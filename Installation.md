@@ -12,7 +12,7 @@
 
 4. Run the dependency installation script 
 
-    a) **chmod +x ./setup/depends.sh  **
+    a) **chmod +x ./setup/depends.sh**
 
     b) **sudo ./setup/depends.sh**
 
