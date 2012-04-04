@@ -1,0 +1,6 @@
+# To Do - v2
+
+1. Multi-processing, dynamically scaling to _n_ CPU core(s)
+
+2. Redo Crack / Challenge ordering and levels (database layout)
+
