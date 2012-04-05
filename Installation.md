@@ -30,7 +30,7 @@
 
 6. Create database tables **python . create**
 
-7. Run bootstrap **python -c "import setup.auth"**
+7. Run bootstrap **python -c "import setup.auth"** if you are in a production environment open up the /setup/auth.py file and set DEV_ENVIRON to False
 
 8. Run the application **python . serve**
 
