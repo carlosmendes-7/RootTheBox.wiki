@@ -8,5 +8,8 @@
 
 4. Per-user statistics
 
+5. Drag 'n Drop file support
+
+6. Tactical World Map
 
 
