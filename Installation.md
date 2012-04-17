@@ -1,4 +1,4 @@
-# Setup - Ubuntu 11.04
+# Setup - Ubuntu 11.10
 
 1. Install Git **sudo apt-get install git-all**
 
