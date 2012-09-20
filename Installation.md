@@ -26,10 +26,10 @@
 
     e) Exit MySQL **exit;**
 
-5. Create database tables **python . create**
+5. Edit rootthebox.cfg using a text editor
 
-6. Run bootstrap **python -c "import setup.auth"** if you are in a production environment open up the /setup/auth.py file and set DEV_ENVIRON to False
+6. Create and init the database tables **python . create bootstrap**
 
 7. Run the application **python . serve**
 
-8. Open browser to _http://localhost:8888_
+8. Open browser to _http://localhost:8888_ (port/etc can be changed in .cfg file)
