@@ -22,7 +22,7 @@
 
     c) Create the database **create database rtb;**
 
-    d) Make permissions **grant all on rtb.* to '<user>'@'localhost';**
+    d) Make permissions **grant all on rtb.* to '\<user\>'@'localhost';**
 
     e) Exit MySQL **exit;**
 
