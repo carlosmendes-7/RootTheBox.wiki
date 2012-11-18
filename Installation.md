@@ -18,7 +18,7 @@
 
     a) Login to mysql **mysql -u root -p**
 
-    b) Create a local user **create user '\<user\>'@'localhost' identified by '\<password\>';** where <user> and <password>, are the same as specified in **rootthebox.cfg**
+    b) Create a local user **create user '\<user\>'@'localhost' identified by '\<password\>';** where \<user\> and \<password\>, are the same as specified in **rootthebox.cfg**
 
     c) Create the database **create database rtb;**
 
