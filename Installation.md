@@ -18,18 +18,19 @@
 
     a) Login to mysql **mysql -u root -p**
 
-    b) Create a local user **create user 'rtbUser'@'localhost' identified by 'rtbUser';** we recommend you change the user/password, if you do update the db connection string in ./models/\_\_init\_\_.py
+    b) Create a local user **create user '<user>'@'localhost' identified by '<password>';** where <user> and <password>, are the same as specified in **rootthebox.cfg**
 
     c) Create the database **create database rtb;**
 
-    d) Make permissions **grant all on rtb.* to 'rtbUser'@'localhost';**
+    d) Make permissions **grant all on rtb.* to '<user>'@'localhost';**
 
     e) Exit MySQL **exit;**
 
-5. Edit rootthebox.cfg using a text editor
+5. Edit **rootthebox.cfg** using a text editor; change any applicable settings.
 
 6. Create and init the database tables **python . create bootstrap**
+a. Optionally run **python . setup <file>** to execute a game setup script. 
 
-7. Run the application **python . serve**
+8. Run the application **python . serve**
 
-8. Open browser to _http://localhost:8888_ (port/etc can be changed in .cfg file)
+8. Open browser to _http://<domain>:8888_ (port/etc can be changed in .cfg file)
