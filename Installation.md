@@ -34,7 +34,7 @@
 
 6. Create and init the database tables **python . create bootstrap**
 
-    a) Optionally run **python . setup \<file\>** to execute a game setup script. 
+    a) Optionally run **python . setup \<file\>** to execute a game setup script.  See **setup/game.py** for example code; if no file is specified this script will run.
 
 8. Run the application **python . serve**
 
