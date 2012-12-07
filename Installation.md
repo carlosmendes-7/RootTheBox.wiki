@@ -1,6 +1,6 @@
 # Setup - Ubuntu/Debian
 
-1. Install Git **sudo apt-get install git-all**
+1. Install Git **sudo apt-get install git**
 
 2. Clone the Github repo 
 
@@ -10,9 +10,9 @@
 
 3. Run the dependency installation script 
 
-    a) **chmod +x ./setup/depends.sh**
+    a) **sudo ./setup/depends.sh**
 
-    b) **sudo ./setup/depends.sh**
+    b) Follow on screen prompts
 
 4. Create the database and user
 
@@ -27,6 +27,10 @@
     e) Exit MySQL **exit;**
 
 5. Edit **rootthebox.cfg** using a text editor; change any applicable settings.
+
+   a) Be sure to edit **domain** to your local IP or your domain name
+
+   b) Be sure to add any IPs that need access to the admin interface to **admin_ips**
 
 6. Create and init the database tables **python . create bootstrap**
 
