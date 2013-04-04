@@ -32,10 +32,10 @@
 
    b) Be sure to add any IPs that need access to the admin interface to **admin_ips**
 
-6. Create and init the database tables **python . create bootstrap**
+6. Create and init the database tables **python . -c**
 
-    a) Optionally run **python . setup \<file\>** to execute a game setup script.  See **setup/game.py** for example code; if no file is specified this script will run.
+    a) Optionally run **python . -g** to execute a game setup script.
 
-8. Run the application **python . serve**
+8. Run the application **python . -s**
 
 8. Open browser to _http://\<domain\>:8888_ (port/etc can be changed in .cfg file)
