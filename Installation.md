@@ -38,4 +38,4 @@
 
 8. Run the application **python . -s**
 
-8. Open browser to _http://\<domain\>:8888_ (port/etc can be changed in .cfg file) test
+8. Open browser to _http://\<domain\>:8888_ (port/etc can be changed in .cfg file)
