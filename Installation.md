@@ -1,5 +1,7 @@
 # Setup - Ubuntu/Debian
 
+[Video Tutorial](http://www.youtube.com/watch?v=3Bx3rOVFEL8&hd=1)
+
 1. Install Git **sudo apt-get install git**
 
 2. Clone the Github repo 
