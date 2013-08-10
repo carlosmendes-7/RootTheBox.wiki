@@ -1,5 +1,5 @@
 # Root the Box
-Root the Box attempts to engage novice and experienced hackers alike by combining a fun game-like environment, with realistic challenges that convey knowledge applicable to real-world penetration testing.  Just as in traditional CTF games, each team attacks targets of varying difficulty and sophistication attempting to collect flags.  However in Root the Box, teams can also create "Botnets" by uploading a small bot program to target machines.  Teams are periodically rewarded with (in-game) money for each bot in their botnet; the larger the botnet the larger the reward.
+Root the Box attempts to engage novice and experienced hackers alike by combining a fun game-like environment, with realistic challenges that convey knowledge applicable to real-world penetration testing.  Just as in traditional CTF games, each team attacks targets of varying difficulty and sophistication, attempting to collect flags.  However in Root the Box, teams can also create "Botnets" by uploading a small bot program to target machines.  Teams are periodically rewarded with (in-game) money for each bot in their botnet; the larger the botnet the larger the reward.
 
 A bot script is successfully executed on a target machine:
 
