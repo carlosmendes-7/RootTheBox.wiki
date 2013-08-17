@@ -30,14 +30,12 @@
 
 5. Edit **rootthebox.cfg** using a text editor; change any applicable settings.
 
-   a) Be sure to edit **domain** to your local IP or your domain name
+   a) Be sure to add any IPs that need access to the admin interface to **admin_ips**
 
-   b) Be sure to add any IPs that need access to the admin interface to **admin_ips**
+6. Create and init the database tables **./rootthebox.py --create-tables**
 
-6. Create and init the database tables **python . -c**
+    a) Optionally run **./rootthebox.py --game** to execute a game setup script.
 
-    a) Optionally run **python . -g** to execute a game setup script.
-
-8. Run the application **python . -s**
+8. Run the application **./rootthebox.py --start**
 
 8. Open browser to _http://\<domain\>:8888_ (port/etc can be changed in .cfg file)
