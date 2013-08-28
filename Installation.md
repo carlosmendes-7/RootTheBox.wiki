@@ -34,8 +34,10 @@
 
 6. Create and init the database tables **./rootthebox.py --create-tables**
 
-    a) Optionally run **./rootthebox.py --game** to execute a game setup script.
+    a) Optionally run **./rootthebox.py --xml** to import any XML file(s).
 
 8. Run the application **./rootthebox.py --start**
 
-8. Open browser to _http://\<domain\>:8888_ (port/etc can be changed in .cfg file)
+8. Open browser to _http://\<domain\>:\<port\>_ 
+
+    a) Port/etc can be changed in .cfg file
