@@ -22,9 +22,9 @@
 
     b) Create a local user **create user '\<user\>'@'localhost' identified by '\<password\>';**   where \<user\> and \<password\>, are the same as specified in **rootthebox.cfg**
 
-    c) Create the database **create database rtb;**
+    c) Create the database **create database rootthebox;**
 
-    d) Make permissions **grant all on rtb.* to '\<user\>'@'localhost';**
+    d) Make permissions **grant all on rootthebox.* to '\<user\>'@'localhost';**
 
     e) Exit MySQL **exit;**
 
