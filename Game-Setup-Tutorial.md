@@ -10,10 +10,12 @@ You will want to create corporations first, see [creating corporations](https://
 ## Boxes
 Each box represents a host that teams can attack, each box belongs to a corporation and contains multiple flags representing some type of information the team is tasked with obtaining (see flags for details). 
 
-See [creating corporations](https://github.com/moloch--/RootTheBox/wiki/How-to-Create-a-Box) for details on creating new boxes.
+See [creating boxes](https://github.com/moloch--/RootTheBox/wiki/How-to-Create-a-Box) for details on creating new boxes.
 
 ## Flags
 Teams must capture flags by hacking into boxes and retrieving some information. Flags currently take three forms described below.
+
+See [creating flags](https://github.com/moloch--/RootTheBox/wiki/How-to-Create-a-Flag) for details on creating new boxes.
 
 ### Static Flags
 A static flag is a simple string, when a team attempts to capture a flag of this type they simply submit a string and it is compared to the flag's string on the server, and must be an exact match in order for the team to capture the flag.
