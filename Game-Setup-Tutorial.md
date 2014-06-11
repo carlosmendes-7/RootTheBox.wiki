@@ -8,7 +8,7 @@ A corporation is a set of boxes, for example a corporation may have a Web server
 You will want to create corporations first, see [creating corporations](https://github.com/moloch--/RootTheBox/wiki/How-to-Create-a-Corporation) for details.
 
 ## Boxes
-Each box represents a host that teams can attack, each box belongs to a corporation and contains multiple flags representing some type of information the team is tasked with obtaining (see flags for details). 
+Each box represents a host that teams can attack, each box belongs to a corporation and contains multiple flags representing some type of information the team is tasked with obtaining (see [flags](https://github.com/moloch--/RootTheBox/wiki/Game-Setup-Tutorial#flags) for details). 
 
 See [creating boxes](https://github.com/moloch--/RootTheBox/wiki/How-to-Create-a-Box) for details on creating new boxes.
 
