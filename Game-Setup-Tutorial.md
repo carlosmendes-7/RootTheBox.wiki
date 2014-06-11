@@ -1,0 +1,19 @@
+# Overview of a Game
+
+A Root the Box game consists of flags, boxes, and corporations. 
+
+## Corporations
+A corporation is a set of boxes, for example a corporation may have a Web server and a database server, it is also recommended that the administrators organize their challenges with this in mind (for example re-using passwords between boxes within the same corporation). Corporations allow for challenges to consist of entire networks of machines instead of just one box.
+
+## Boxes
+Each box represents a host that teams can attack, each box belongs to a corporation and contains multiple flags representing some type of information the team is tasked with obtaining (see flags for details). 
+
+## Flags
+Teams must capture flags by hacking into boxes and retrieving some information. Flags currently take three forms described below.
+
+### Static Flags
+A static flag is a simple string, when a team attempts to capture a flag of this type they simply submit a string and it is compared to the flag's string on the server, and must be an exact match in order for the team to capture the flag.
+
+### Regex Flags
+A regex flag is compared using a regular expression provided by the administrators. Teams submit a string, if the sting matches the regular expression they awarded the flag. This allows for versatility in what a team can submit and still successfully capture the flag (e.g. a insensitive comparison)
+
