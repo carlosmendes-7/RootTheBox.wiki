@@ -1,6 +1,6 @@
-Welcome to the RootTheBox wiki!
+# Welcome to the RootTheBox wiki!
 
-
+## Popular Pages
 [Installation Tutorial](https://github.com/moloch--/RootTheBox/wiki/Installation)
 
-[Planned Updates](https://github.com/moloch--/RootTheBox/wiki/To-Do---v0.3)
+[Game Setup](https://github.com/moloch--/RootTheBox/wiki/Game-Setup-Tutorial)
