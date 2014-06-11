@@ -1,1 +1,1 @@
-![Root the Box](http://root-the-box.com/img/rtb-logo.png)
+ 
