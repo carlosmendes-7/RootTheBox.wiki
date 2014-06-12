@@ -27,10 +27,12 @@ _coming soon_
 
 ## Application Configuration
 1. Open __rootthebox.cfg__ using a text editor
-* Be sure to add any IPs that need access to the admin interface to __admin_ips__
-* Ensure that the __domain__ is set correctly, this will be used for websocket connections; if any real-time features are not working properly (notifications, scoreboards, etc) this setting is most likely incorrect.
-* For production deployments it is imperative to set __bootstrap__ is set to __production__ and __debug__ to __False__
-* Edit any other applicable settings, please note that you can also modify several of the settings from the administrative web interface later. For an explanation of each settings please see the [configuration details]() page.
+* Find the __[Database]__ section, and edit settings accordingly.
+* Be sure to add whitelist any IP addresses that need access to the admin interface. This can be done by editing the __admin_ips__ setting, in the __[Security]__ section.
+* Ensure that __domain__ is set correctly under the __[Server]__ section, this will be used for websocket connections; if any real-time features are not working properly (notifications, scoreboards, etc) this setting is most likely incorrect.
+* For production deployments it is imperative to set __bootstrap__ is set to __production__ and __debug__ to __False__, it is also recommended to set the database password to __RUNTIME__.
+
+Edit any other applicable settings, please note that you can also modify __[Game]__ settings from the administrative web interface later. For an explanation of each settings please see the [configuration details]() page.
 
 ## Setup and Bootstrap
 1. Create and init the database tables __./rootthebox.py --create-tables__
