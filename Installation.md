@@ -1,6 +1,6 @@
 # Ubuntu/Debian
 
-[Video Tutorial](http://www.youtube.com/watch?v=3Bx3rOVFEL8&hd=1)
+[Video Tutorial](http://www.youtube.com/watch?v=3Bx3rOVFEL8&hd=1) - please note this was created with a slightly older version, you setup may differ slightly.
 
 ## Installing Git
 1. __sudo apt-get install git__
