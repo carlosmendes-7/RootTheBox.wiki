@@ -10,6 +10,8 @@
 ## Install Dependancies 
 1. Run the dependency installation script, __sudo ./setup/depends.sh__ follow on screen prompts
 
+If you are on any operating system other than Ubuntu/Debian, you will need to install the dependancies manually (at least until I get around to improving the setup script). 
+
 ## Database Setup
 Root the Box supports MySQL, SQLite, and Postgres. However, it is recommended that you use MySQL.
 
