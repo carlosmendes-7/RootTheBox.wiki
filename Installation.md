@@ -37,9 +37,10 @@ _coming soon_
 Edit any other applicable settings, please note that you can also modify __[Game]__ settings from the administrative web interface later. For an explanation of each settings please see the [configuration details]() page.
 
 ## Setup and Bootstrap
-1. Create and init the database tables __./rootthebox.py --create-tables__
-* Optionally run **./rootthebox.py --xml** to import any XML file(s).
-* Run the application **./rootthebox.py --start**
+1. Create and initialize the database tables __./rootthebox.py --create-tables__, you only need to do this once.
+* Optionally run __./rootthebox.py --xml__ to import any XML file(s), you can also import/export XML files later through the web interface.
+* You may also optionally recompile the Windows botnet binaries if you don't trust the ones from the repo, this can be done using the __bot/build_bot.py__ script (requires Py2Exe).
+* Run the application __./rootthebox.py --start__
 * Open browser to _http://\<domain\>:\<port\>_, the port/etc can be changed in .cfg file
 
 If everything seems to be working move on to the [game setup](https://github.com/moloch--/RootTheBox/wiki/Game-Setup-Tutorial).
