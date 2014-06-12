@@ -1,43 +1,39 @@
-# Setup - Ubuntu/Debian
+# Ubuntu/Debian
 
 [Video Tutorial](http://www.youtube.com/watch?v=3Bx3rOVFEL8&hd=1)
 
-1. Install Git **sudo apt-get install git**
+## Installing Git
+1. __sudo apt-get install git__
+* Clone the Github repo, __git clone git://github.com/moloch--/RootTheBox.git__
+* Switch into the repo directory, __cd RootTheBox__
 
-2. Clone the Github repo 
+## Install Dependancies 
+1. Run the dependency installation script, __sudo ./setup/depends.sh__ follow on screen prompts
 
-    a) **git clone git://github.com/moloch--/RootTheBox.git**
+## Database Setup
+Root the Box supports MySQL, SQLite, and Postgres. However, it is recommended that you use MySQL.
 
-    b) **cd RootTheBox**
+### MySQL
+1.  Login to mysql **mysql -u root -p**
+* Create a local user __create user '\<user\>'@'localhost' identified by '\<password\>';__   Remember your \<user\> and \<password\>, we'll need these later.
+* Create the database __create database rootthebox;__
+* Setup database permissions __grant all on rootthebox.* to '\<user\>'@'localhost';__
 
-3. Run the dependency installation script 
+### Postgres
+_coming soon_
 
-    a) **sudo ./setup/depends.sh**
+### SQLite
+1. No setup required
 
-    b) Follow on screen prompts
+## Application Configuration
+1. Open __rootthebox.cfg__ using a text editor
+* Be sure to add any IPs that need access to the admin interface to __admin_ips__
+* Ensure that the __domain__ is set correctly, this will be used for websocket connections; if any real-time features are not working properly (notifications, scoreboards, etc) this setting is most likely incorrect.
+* For production deployments it is imperative to set __bootstrap__ is set to __production__ and __debug__ to __False__
+* Edit any other applicable settings, please note that you can also modify several of the settings from the administrative web interface later. For an explanation of each settings please see the [configuration details]() page.
 
-4. Create the database and user
-
-    a) Login to mysql **mysql -u root -p**
-
-    b) Create a local user **create user '\<user\>'@'localhost' identified by '\<password\>';**   where \<user\> and \<password\>, are the same as specified in **rootthebox.cfg**
-
-    c) Create the database **create database rootthebox;**
-
-    d) Make permissions **grant all on rootthebox.* to '\<user\>'@'localhost';**
-
-    e) Exit MySQL **exit;**
-
-5. Edit **rootthebox.cfg** using a text editor; change any applicable settings.
-
-   a) Be sure to add any IPs that need access to the admin interface to **admin_ips**
-
-6. Create and init the database tables **./rootthebox.py --create-tables**
-
-    a) Optionally run **./rootthebox.py --xml** to import any XML file(s).
-
-8. Run the application **./rootthebox.py --start**
-
-8. Open browser to _http://\<domain\>:\<port\>_ 
-
-    a) Port/etc can be changed in .cfg file
+## Setup and Bootstrap
+1. Create and init the database tables __./rootthebox.py --create-tables__
+* Optionally run **./rootthebox.py --xml** to import any XML file(s).
+* Run the application **./rootthebox.py --start**
+* Open browser to _http://\<domain\>:\<port\>_, the port/etc can be changed in .cfg file
