@@ -34,7 +34,7 @@ _coming soon_
 * Ensure that __domain__ is set correctly under the __[Server]__ section, this will be used for websocket connections; if any real-time features are not working properly (notifications, scoreboards, etc) this setting is most likely incorrect.
 * For production deployments it is imperative to set __bootstrap__ is set to __production__ and __debug__ to __False__, it is also recommended to set the database password to __RUNTIME__.
 
-Edit any other applicable settings, please note that you can also modify __[Game]__ settings from the administrative web interface later. For an explanation of each settings please see the [configuration details]() page.
+Edit any other applicable settings, please note that you can also modify __[Game]__ settings from the administrative web interface later. For an explanation of each settings please see the [configuration details](https://github.com/moloch--/RootTheBox/wiki/Configuration-File-Details) page.
 
 ## Setup and Bootstrap
 1. Create and initialize the database tables __./rootthebox.py --create-tables__, you only need to do this once.
