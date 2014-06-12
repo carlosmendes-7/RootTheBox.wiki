@@ -1,4 +1,3 @@
-
 #[Server]
 ###port
 > Integer [1 - 65535]
@@ -58,6 +57,7 @@ Allow admins to view logged information from the administrative Web UI.
 #[Ssl]
 ###use_ssl
 > Boolean
+
 Enable/disable SSL server, you'll need to manually setup an HTTP/302 to HTTPS if you want it. Generate a self signed certificate/key like so:
 __openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout bar.key -out foo.crt__
 **NOTE:** Enabling this feature also enables strict-transport-security! 
@@ -66,7 +66,6 @@ __openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout bar.key -out foo.c
 > String
 
 Certificate file path (e.g. __./foo.crt__)
-
 
 ###key_file = bar.key
 > String
