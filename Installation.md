@@ -41,3 +41,5 @@ Edit any other applicable settings, please note that you can also modify __[Game
 * Optionally run **./rootthebox.py --xml** to import any XML file(s).
 * Run the application **./rootthebox.py --start**
 * Open browser to _http://\<domain\>:\<port\>_, the port/etc can be changed in .cfg file
+
+If everything seems to be working move on to the [game setup](https://github.com/moloch--/RootTheBox/wiki/Game-Setup-Tutorial).
