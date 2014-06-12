@@ -48,7 +48,6 @@ Set logging level for the file output; if __file_logs__ is set to __True__.
 
 Path to output file for logs; if __file_logs__ is set to __True__.
 
-
 ###enable_logviewer
 > Boolean
 
@@ -58,9 +57,8 @@ Allow admins to view logged information from the administrative Web UI.
 ###use_ssl
 > Boolean
 
-Enable/disable SSL server, you'll need to manually setup an HTTP/302 to HTTPS if you want it. Generate a self signed certificate/key like so:
-__openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout bar.key -out foo.crt__
-**NOTE:** Enabling this feature also enables strict-transport-security! 
+Enable/disable SSL server, you'll need to manually setup an HTTP/302 to HTTPS if you want it.
+**NOTE:** Enabling this feature also enables the Strict-Transport-Security HTTP header! 
 
 ###certificate_file
 > String
@@ -83,7 +81,7 @@ The memcached host
 
 The memcached listen port
 
-###session_age = 1800
+###session_age
 > Integer [seconds]
 
 The number of seconds each session can be alive without activity.
@@ -150,7 +148,7 @@ Set this to __True__ to log sql queries made by the ORM this may contain sensiti
 Set this to __True__ to log sql queries made by the ORM to the botnet in-memory database.  Enable only when you need to debug problems. _Very verbose_ when enabled.
 
 #[Game]
-###game_name = Root the Box
+###game_name
 > String
 
 The game name which appears in Web UI. This can also be configured in the administrative interface.
@@ -212,6 +210,6 @@ The number of chars a user can have for their "bank password".
 
 Upgrade base costs.
 
-###bribe_cost = 1500
+###bribe_cost
 
 This is for SWAT requests
