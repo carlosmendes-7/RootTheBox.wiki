@@ -11,4 +11,4 @@
 * netaddr
 * nose
 
-_You can use __setup/python-depends.sh__ to install these if you have __pip__ on your system__
+_You can use **setup/python-depends.sh** to install these if you have **pip** on your system__
