@@ -65,7 +65,7 @@ Enable/disable SSL server, you'll need to manually setup an HTTP/302 to HTTPS if
 
 Certificate file path (e.g. __./foo.crt__)
 
-###key_file = bar.key
+###key_file
 > String
 
 Key file path (e.g. __./bar.key__)
@@ -87,7 +87,7 @@ The memcached listen port
 The number of seconds each session can be alive without activity.
 
 #[Security]
-###admin_ips = 127.0.0.1
+###admin_ips
 > String [IP Address, IPAddress2]
 
 Comma separated list of IPs that can access the administrative web interface, for example: __admin_ips = 127.0.0.1,192.168.0.25,10.34.0.2__.
