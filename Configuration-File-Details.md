@@ -12,7 +12,7 @@ This enables/disables debug mode. With debug mode on the server will provide sta
 ###bootstrap
 > String [development | production]
 
-This determines what happens when __./rootthebox.py --create-tables__ does, with production bootstrap the administrator account is based on user input, there is no default administrative user or password when this is used. When a development bootstrap is performed the database is initialized with a default user _admin_ with a password of _nimda123_. _It is imperative to set this to value to **production** for production deployments._
+This determines what kind of data __./rootthebox.py --create-tables__ generates, with production bootstrap the administrator account is based on user input, there is no default administrative user or password when this is used. When a development bootstrap is performed the database is initialized with a default user _admin_ with a password of _nimda123_. _It is imperative to set this to value to **production** for production deployments._
 
 ###domain
 > String 
