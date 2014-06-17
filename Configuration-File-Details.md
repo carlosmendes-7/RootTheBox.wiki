@@ -17,8 +17,7 @@ This determines what kind of data __./rootthebox.py --create-tables__ generates,
 ###domain
 > String 
 
-Set "domain" to your local ip/hostname, this is the address websockets will connect to Set to 'auto' to attempt to resolve your local ip automatically
-domain = localhost
+Set __domain__ to your local IP/hostname, this is the address websockets will connect to, by default this is set to __auto__ which will attempt to resolve your local IP automatically, however this isn't always reliable and it is recommended that you configure this setting manually.
 
 ###theme
 > String
