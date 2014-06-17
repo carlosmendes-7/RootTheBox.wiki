@@ -95,6 +95,7 @@ Comma separated list of IPs that can access the administrative web interface, fo
 > Boolean
 
 When __x-headers__ is set to __True__, the application will honor the real IP address provided by a load balancer in the _X-Real-Ip_ or _X-Forwarded-For_ HTTP header.
+
 __NOTE:__ This can affect the admin IP address security restrictions; if you enable this setting it is important that clients cannot directly send requests to the application, or they can manually add an arbitrary _X-Forwarded-For_ header. 
 
 #[Recaptcha]
@@ -113,7 +114,7 @@ Recaptcha private key; get one at [http://recaptcha.com](http://recaptcha.com).
 ###dialect
 > String [mysql | postgresql | sqlite]
 
-The determines the database type, Root the Box supports 'mysql', 'postgresql', or 'sqlite'; defaults to mysql if an invalid dialect is used.
+The determines the database type, Root the Box supports __mysql__, __postgresql__, or __sqlite__; defaults to __mysql__ if an invalid dialect is used.
 
 ###name
 > String
@@ -128,23 +129,23 @@ The database hostname.
 ###user
 > String
 
-The database user, leave blank or set to 'RUNTIME' if you want to prompt for credentials when the application starts, this keeps sensitive db credentials out of plain-text files, and is recommended for production. This setting is not used for SQLite databases.
+The database user, leave blank or set to __RUNTIME__ if you want to prompt for credentials when the application starts, this keeps sensitive db credentials out of plain-text config files, and is recommended for production. This setting is not used for SQLite databases.
 
 ###password
 > String
 
-The database user's password, leave blank or set to 'RUNTIME' if you want to prompt for credentials when the application starts, this keeps sensitive db credentials out of plain-text files, and is recommended for production. This setting is not used for SQLite databases.
+The database user's password, leave blank or set to __RUNTIME__ if you want to prompt for credentials when the application starts, this keeps sensitive db credentials out of plain-text config files, and is recommended for production. This setting is not used for SQLite databases.
 
 
 ###orm_sql
 > Boolean
 
-Set this to __True__ to log sql queries made by the ORM this may contain sensitive information!  Enable only when you need to debug problems. _Very verbose_ when enabled.
+Set this to __True__ to log SQL queries made by the ORM, these queries may contain sensitive information!  Enable only when you need to debug problems. _Very verbose_ when enabled.
 
 ###bot_sql
 > Boolean
 
-Set this to __True__ to log sql queries made by the ORM to the botnet in-memory database.  Enable only when you need to debug problems. _Very verbose_ when enabled.
+Set this to __True__ to log SQL queries made by the ORM to the botnet in-memory database.  Enable only when you need to debug problems. _Very verbose_ when enabled.
 
 #[Game]
 ###game_name
