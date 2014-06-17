@@ -26,7 +26,7 @@ Root the Box supports MySQL, SQLite, and Postgres. However, it is recommended th
 * Updated your configuration file accordingly
 
 ### SQLite
-1. No setup required, just edit your .cfg file; find the __[Database]__ section and set __dialect__ to __sqlite__
+1. No setup required, just edit your .cfg file; find the __[Database]__ section and set __dialect__ to __sqlite__ a database file will be created based on the __name__ setting.
 
 ## Application Configuration
 1. Open __rootthebox.cfg__ using a text editor
