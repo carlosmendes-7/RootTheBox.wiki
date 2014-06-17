@@ -42,6 +42,6 @@ Edit any other applicable settings, please note that you can also modify __[Game
 * Optionally run __./rootthebox.py --xml__ to import any XML file(s), you can also import/export XML files later through the web interface.
 * You may also optionally recompile the Windows botnet binaries if you don't trust the ones from the repo, this can be done using the __bot/build_bot.py__ script (requires Py2Exe).
 * Run the application __./rootthebox.py --start__
-* Open browser to _http://\<domain\>:\<port\>_, the port/etc can be changed in .cfg file
+* Open a Web browser and go to _http://\<domain\>:\<port\>_ and you should be greeted with a splash screen.
 
 If everything seems to be working move on to the [game setup](https://github.com/moloch--/RootTheBox/wiki/Game-Setup-Tutorial).
