@@ -1,6 +1,6 @@
 # A Game of Hackers
 
-A Root the Box games are comprised of flags, boxes, and corporations. 
+Root the Box games are comprised of flags, boxes, and corporations:
 
 ## Corporations
 A corporation is a set of boxes, for example a corporation may have a Web server and a database server, it is also recommended that the administrators organize their challenges with this in mind (for example re-using passwords between boxes within the same corporation). Corporations allow for challenges to consist of entire networks of machines instead of just one box.
