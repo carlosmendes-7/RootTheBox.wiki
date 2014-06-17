@@ -95,7 +95,7 @@ Comma separated list of IPs that can access the administrative web interface, fo
 ###x-headers
 > Boolean
 
-If x-headers is set to __True__, the app will honor the real IP address provided by a load balancer in the _X-Real-Ip_ or _X-Forwarded-For_ HTTP header.
+When __x-headers__ is set to __True__, the application will honor the real IP address provided by a load balancer in the _X-Real-Ip_ or _X-Forwarded-For_ HTTP header.
 __NOTE:__ This can affect the admin IP address security restrictions; if you enable this setting it is important that clients cannot directly send requests to the application, or they can manually add an arbitrary _X-Forwarded-For_ header. 
 
 #[Recaptcha]
