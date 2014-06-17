@@ -22,7 +22,8 @@ Root the Box supports MySQL, SQLite, and Postgres. However, it is recommended th
 * Setup database permissions __grant all on rootthebox.* to '\<user\>'@'localhost';__
 
 ### Postgres
-_coming soon_
+1. You will need to install the Python Postgres driver, this _is not_ automatically installed by the setup scripts, you can easily install it using __sudo pip install py-postgresql__
+* Updated your configuration file accordingly
 
 ### SQLite
 1. No setup required, just edit your .cfg file; find the __[Database]__ section and set __dialect__ to __sqlite__
