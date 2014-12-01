@@ -1,4 +1,4 @@
-From the administration account simply select *Create* > *New Box* as shown below:
+From the administration account simply select **Create** => **New Box** as shown below:
 
 [![Create a new box](http://root-the-box.com/screenshots/create-box/create-box1.png)](http://root-the-box.com/screenshots/create-box/create-box1.png)
 
