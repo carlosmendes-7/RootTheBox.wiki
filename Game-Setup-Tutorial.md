@@ -1,5 +1,7 @@
 # A Game of Hackers
 
+**NOTE:** This section assumes you've already completed the [installation](https://github.com/moloch--/RootTheBox/wiki/Installation) phase.
+
 We have found that providing a bit of narrative around Root the Box oftentimes helps players stay engaged. Think about adding a bit to your next CTF, as you're setting everything up it's an important aspect to keep in mind.
 
 ## Corporations
