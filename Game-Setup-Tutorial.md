@@ -15,9 +15,9 @@ Each box represents a host that teams can attack, each box belongs to a corporat
 See [creating boxes](https://github.com/moloch--/RootTheBox/wiki/How-to-Create-a-Box) for details on creating new boxes.
 
 ## Flags
-Teams must capture flags by hacking into boxes and retrieving some information. Flags currently take three forms described below.
+Teams must capture flags by hacking into boxes and retrieving some information. Teams are rewarded with money once they successfully capture a flag.
 
-See [creating flags](https://github.com/moloch--/RootTheBox/wiki/How-to-Create-a-Flag) for details on creating new boxes.
+See [creating flags](https://github.com/moloch--/RootTheBox/wiki/How-to-Create-a-Flag) for details on creating new flags.
 
 ## Game Levels
 All teams/players start at level 0 and unlock new levels by capturing all the flags on the current level, or paying money to unlock higher levels. Players cannot see or submit flags for levels they have not unlocked.
