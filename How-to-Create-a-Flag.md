@@ -14,3 +14,17 @@ Teams must capture and submit a file in order to capture these flags. Note that 
 From the administrator account and select **Create** => **New Flag** => *{Flag Type}* based on the type of flag you want to create (as described above):
 
 [![Create a New Flag](http://root-the-box.com/screenshots/create-flag/create-flag1.png)](http://root-the-box.com/screenshots/create-flag/create-flag1.png)
+
+Next enter the following information (may differ slightly depending on flag type):
+
+1. **Flag Name:** A publicly visible name for this flag, it can be anything but should go along with the narrative of the game.
+
+1. **Description:** A publicly visible description of the flag, this should describe what the flag *is*. For example, *The sql database administrative password* or *The `/root/secret.jpg` file*, something along those lines.
+
+1. **Capture Message:** This is an optional message that appears when a player successfully captures the flag.
+
+1. **Reward:** The reward value (in $$$) for capturing this flag, this should be based on the difficulty of getting the flag.
+
+1. **Box:** The box on which the flag resides. If you don't see any options here you need to go [create a box](https://github.com/moloch--/RootTheBox/wiki/How-to-Create-a-Box) first.
+
+[![Create a New Flag](http://root-the-box.com/screenshots/create-flag/create-flag2.png)](http://root-the-box.com/screenshots/create-flag/create-flag2.png)
