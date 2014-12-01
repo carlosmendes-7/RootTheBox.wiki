@@ -3,7 +3,7 @@
 * Memcached / libmemcached
 
 # Python Dependancies 
-1. Tornado 3.1+
+1. Tornado 3.x
 * PBKDF2
 * SQLAlchemy
 * pylibmc
