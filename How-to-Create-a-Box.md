@@ -6,7 +6,7 @@ New you will need to enter the following information:
 
 1. **Box Name:** This is an arbitrarily chosen name (the machine's hostname is a good option, but not required). This is what the players will see when they log in and attempt to submit flags.
 
-1. **Game Level:** This is the assigned game level to the box. All teams/players start at level 0 and unlock new levels by capturing all the flags on the current level, or paying money to unlock higher levels. You can assign a box to any level you want but it won't be visible until a team unlocks that level. To create levels see [creating Game Levels](https://github.com/moloch--/RootTheBox/wiki/How-to-Create-a-Game-Level).
+1. **Game Level:** This is the assigned [game level](https://github.com/moloch--/RootTheBox/wiki/Game-Setup-Tutorial#game-levels) to the box. You can assign a box to any level you want but remember it won't be visible until the team unlocks that level. To create levels see [creating Game Levels](https://github.com/moloch--/RootTheBox/wiki/How-to-Create-a-Game-Level).
 
 1. **Corporation:** This is the corporation that owns this box. If you do not see anything in the dropdown menu you need to go [create a corporation first](https://github.com/moloch--/RootTheBox/wiki/How-to-Create-a-Corporation).
 
