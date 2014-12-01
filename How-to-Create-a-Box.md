@@ -2,7 +2,7 @@
 
 From the administration account simply select *Create* > *New Box* as shown below:
 
-![Create a new box](http://root-the-box.com/screenshots/create-box/create-box1.png)
+[![Create a new box](http://root-the-box.com/screenshots/create-box/create-box1.png)](http://root-the-box.com/screenshots/create-box/create-box1.png)
 
 New you will need to enter the following information:
 
@@ -22,8 +22,8 @@ New you will need to enter the following information:
 
 When you're all done simply click *Create Box* if you mess something up don't worry we can edit it later.
 
-![Create a new box](http://root-the-box.com/screenshots/create-box/create-box2.png)
+[![Create a new box](http://root-the-box.com/screenshots/create-box/create-box2.png)](http://root-the-box.com/screenshots/create-box/create-box2.png)
 
 If everything worked you should be taken to the **Target Management** screen and you should see your newly created box under the selected corporation. Next we'll need to [add some flags](https://github.com/moloch--/RootTheBox/wiki/How-to-Create-a-Flag). 
 
-![Create a new box](http://root-the-box.com/screenshots/create-box/create-box3.png)
+[![Create a new box](http://root-the-box.com/screenshots/create-box/create-box3.png)](http://root-the-box.com/screenshots/create-box/create-box3.png)
