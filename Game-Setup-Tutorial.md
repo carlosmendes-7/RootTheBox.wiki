@@ -20,6 +20,6 @@ Teams must capture flags by hacking into boxes and retrieving some information. 
 See [creating flags](https://github.com/moloch--/RootTheBox/wiki/How-to-Create-a-Flag) for details on creating new boxes.
 
 ## Game Levels
-All teams/players start at level 0 and unlock new levels by capturing all the flags on the current level, or paying money to unlock higher levels.
+All teams/players start at level 0 and unlock new levels by capturing all the flags on the current level, or paying money to unlock higher levels. Players cannot see or submit flags for levels they have not unlocked.
 
 See [creating game levels](https://github.com/moloch--/RootTheBox/wiki/How-to-Create-a-Game-Level) for details on creating new game levels.
