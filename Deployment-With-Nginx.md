@@ -1,0 +1,3 @@
+Root the Box works well with Nginx.
+
+Coming soon ...
