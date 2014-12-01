@@ -11,6 +11,6 @@ Teams must capture and submit a file in order to capture these flags. Note that 
 
 
 ## Create a Flag
-To create a flag log in to the administrator account and select **Create** => **New Flag** => *{Flag Type}* and then the type of flag you'd like to create (as described above):
+From the administrator account and select **Create** => **New Flag** => *{Flag Type}* based on the type of flag you want to create (as described above):
 
 [![Create a New Flag](http://root-the-box.com/screenshots/create-flag/create-flag1.png)](http://root-the-box.com/screenshots/create-flag/create-flag1.png)
