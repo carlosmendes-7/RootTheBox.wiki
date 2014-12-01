@@ -27,4 +27,6 @@ Next enter the following information (may differ slightly depending on flag type
 
 1. **Box:** The box on which the flag resides. If you don't see any options here you need to go [create a box](https://github.com/moloch--/RootTheBox/wiki/How-to-Create-a-Box) first.
 
+When you're ready just click the **Create Flag** button.
+
 [![Create a New Flag](http://root-the-box.com/screenshots/create-flag/create-flag2.png)](http://root-the-box.com/screenshots/create-flag/create-flag2.png)
