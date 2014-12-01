@@ -1,5 +1,7 @@
 # Creating Flags
 
+First you'll want to decide what kind of flag you want to create. There are several different types of flags you can choose from:
+
 ### Static Flags
 A static flag is a simple string, when a team attempts to capture a flag of this type they simply submit a string and it is compared to the flag's string on the server, and must be an exact match in order for the team to capture the flag.
 
