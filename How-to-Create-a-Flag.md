@@ -1,5 +1,3 @@
-# Creating Flags
-
 First you'll want to decide what kind of flag you want to create. There are several different types of flags you can choose from:
 
 ### Static Flags
@@ -12,6 +10,7 @@ A regex flag is compared using a regular expression provided by the administrato
 Teams must capture and submit a file in order to capture these flags. Note that only the SHA1 of the file is stored on the server, not the entire file. Because of the nature of SHA1 teams must submit the __exact__ same file in order to successfully capture the flag.
 
 
+## Create a Flag
 To create a flag log in to the administrator account and select *Create* > *New Flag* and then the type of flag you'd like to create (as described above):
 
 [![Create a New Flag](http://root-the-box.com/screenshots/create-flag/create-flag1.png)](http://root-the-box.com/screenshots/create-flag/create-flag1.png)
