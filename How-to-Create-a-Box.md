@@ -24,6 +24,6 @@ When you're all done simply click *Create Box* if you mess something up don't wo
 
 ![Create a new box](http://root-the-box.com/screenshots/create-box/create-box2.png)
 
-If everything worked you should be taken to the **Target Management** screen and you should see your newly created box under the selected corporation:
+If everything worked you should be taken to the **Target Management** screen and you should see your newly created box under the selected corporation. Next we'll need to [add some flags](https://github.com/moloch--/RootTheBox/wiki/How-to-Create-a-Flag). 
 
 ![Create a new box](http://root-the-box.com/screenshots/create-box/create-box3.png)
