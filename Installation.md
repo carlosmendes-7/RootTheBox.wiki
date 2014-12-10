@@ -40,10 +40,13 @@ This should create a file in `./files/rootthebox.cfg` with the default config; p
 Edit any other applicable settings, please note that you can also modify some settings from the administrative web interface later. For an explanation of each settings please see the [configuration details](https://github.com/moloch--/RootTheBox/wiki/Configuration-File-Details) page.
 
 ## Setup
-1. Next we need to create and initialize the database tables, execute __./rootthebox.py --setup=prod__, you only need to do this once.
-* Optionally run __./rootthebox.py --xml__ to import any XML file(s), you can also import/export XML files later through the web interface.
+1. Next we need to create and initialize the database tables, execute the following command (you only need to do this once): 
+
+```./rootthebox.py --setup=prod```
+
+* Optionally, run ```./rootthebox.py --xml foo.xml``` to import any XML file(s), you can also import/export XML files later through the web interface.
 * You may also optionally recompile the Windows botnet binaries if you don't trust the ones from the repo, this can be done using the __bot/build_bot.py__ script (requires Py2Exe). *(I'm planning to add cross-compile support at a later time)*
-* Run the application __./rootthebox.py --start__
+* Run the application ```./rootthebox.py --start```  or if you want to use pypy ```pypy rootthebox.py --start``` 
 * Open a Web browser and go to _http://\<domain\>:\<port\>_ and you should be greeted with a splash screen.
 
 If everything seems to be working move on to the [game setup](https://github.com/moloch--/RootTheBox/wiki/Game-Setup-Tutorial).
