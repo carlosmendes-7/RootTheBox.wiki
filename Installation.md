@@ -40,7 +40,7 @@ This should create a file in `./files/rootthebox.cfg` with the default config; p
 Edit any other applicable settings, please note that you can also modify some settings from the administrative web interface later. For an explanation of each settings please see the [configuration details](https://github.com/moloch--/RootTheBox/wiki/Configuration-File-Details) page.
 
 ## Setup
-1. Next we need to create and initialize the database tables, execute the following command (you only need to do this once): 
+* Next we need to create and initialize the database tables, execute the following command (you only need to do this once): 
 
 ```./rootthebox.py --setup=prod```
 
