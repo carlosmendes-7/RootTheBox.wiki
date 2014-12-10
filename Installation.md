@@ -29,7 +29,7 @@ Root the Box supports MySQL, SQLite, and Postgres. However, it is recommended th
 ## Application Configuration
 * First create a default configuration file by executing the following command:
 
-`rootthebox.py --save` 
+`./rootthebox.py --save` 
 
 This should create a file in `files/rootthebox.cfg` with the default config; please note that this the `./files/` directory is the only directory that the application user needs access to. These directories can also be optionally changed via the command line interface or thru the config file.
 
