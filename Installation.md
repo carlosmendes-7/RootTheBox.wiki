@@ -27,7 +27,12 @@ Root the Box supports MySQL, SQLite, and Postgres. However, it is recommended th
 1. No setup required, just edit your .cfg file; find the __[Database]__ section and set __dialect__ to __sqlite__ a database file will be created based on the __name__ setting.
 
 ## Application Configuration
-* First create a default configuration file by executing the command `rootthebox.py --save` this should create a file in `files/rootthebox.cfg` with the default config.
+* First create a default configuration file by executing the following command:
+
+`rootthebox.py --save` 
+
+This should create a file in `files/rootthebox.cfg` with the default config; please note that this the `./files/` directory is the only directory that the application user needs access to. These directories can also be optionally changed via the command line interface or thru the config file.
+
 * Find the __[Database]__ section, and edit settings accordingly.
 * Be sure to add whitelist any IP addresses that need access to the admin interface. This can be done by editing the __admin_ips__ setting, in the __[Security]__ section.
 * Ensure that __domain__ is set correctly under the __[Server]__ section, this will be used for websocket connections; if any real-time features are not working properly (notifications, scoreboards, etc) this setting is most likely incorrect.
