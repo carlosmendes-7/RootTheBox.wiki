@@ -31,19 +31,18 @@ Root the Box supports MySQL, SQLite, and Postgres. However, it is recommended th
 
 `./rootthebox.py --save` 
 
-This should create a file in `files/rootthebox.cfg` with the default config; please note that this the `./files/` directory is the only directory that the application user needs access to. These directories can also be optionally changed via the command line interface or thru the config file.
+This should create a file in `./files/rootthebox.cfg` with the default config; please note that this the `./files/` directory is the only directory that the application user needs access to. These directories can also be optionally changed via the command line interface or thru the config file.
 
 * Find the __[Database]__ section, and edit settings accordingly.
-* Be sure to add whitelist any IP addresses that need access to the admin interface. This can be done by editing the __admin_ips__ setting, in the __[Security]__ section.
-* Ensure that __domain__ is set correctly under the __[Server]__ section, this will be used for websocket connections; if any real-time features are not working properly (notifications, scoreboards, etc) this setting is most likely incorrect.
-* For production deployments it is imperative to set __bootstrap__ is set to __production__ and __debug__ to __False__, it is also recommended to set the database password to __RUNTIME__.
+* Be sure to add whitelist any IP addresses that need access to the admin interface. This can be done by editing the __admin_ips__ setting, in the __[Server]__ section.
+* Ensure that __origin__ is set correctly under the __[Server]__ section, this will be used for websocket connections; if any real-time features are not working properly (notifications, scoreboards, etc) this setting is most likely incorrect.
 
-Edit any other applicable settings, please note that you can also modify __[Game]__ settings from the administrative web interface later. For an explanation of each settings please see the [configuration details](https://github.com/moloch--/RootTheBox/wiki/Configuration-File-Details) page.
+Edit any other applicable settings, please note that you can also modify some settings from the administrative web interface later. For an explanation of each settings please see the [configuration details](https://github.com/moloch--/RootTheBox/wiki/Configuration-File-Details) page.
 
-## Setup and Bootstrap
-1. Create and initialize the database tables __./rootthebox.py --setup=prod__, you only need to do this once.
+## Setup
+1. Next we need to create and initialize the database tables, execute __./rootthebox.py --setup=prod__, you only need to do this once.
 * Optionally run __./rootthebox.py --xml__ to import any XML file(s), you can also import/export XML files later through the web interface.
-* You may also optionally recompile the Windows botnet binaries if you don't trust the ones from the repo, this can be done using the __bot/build_bot.py__ script (requires Py2Exe).
+* You may also optionally recompile the Windows botnet binaries if you don't trust the ones from the repo, this can be done using the __bot/build_bot.py__ script (requires Py2Exe). *(I'm planning to add cross-compile support at a later time)*
 * Run the application __./rootthebox.py --start__
 * Open a Web browser and go to _http://\<domain\>:\<port\>_ and you should be greeted with a splash screen.
 
