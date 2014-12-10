@@ -50,3 +50,13 @@ Edit any other applicable settings, please note that you can also modify some se
 * Open a Web browser and go to _http://\<domain\>:\<port\>_ and you should be greeted with a splash screen.
 
 If everything seems to be working move on to the [game setup](https://github.com/moloch--/RootTheBox/wiki/Game-Setup-Tutorial).
+
+
+## Debugging
+
+If you run into problems and need to debug here are some useful commands to help, **be warned running the application in debug mode removed certain security features**.
+
+* Start the application in debug mode: ```rootthebox.py --start --debug```
+* Increase the verbosity of  the logs: ```rootthebox.py --start --logging=debug```
+* All of the above: ```rootthebox.py --start --debug --logging=debug```
+* All of the above and log SQL queires: ```rootthebox.py --start --debug --logging=debug --log_sql```
