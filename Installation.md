@@ -34,7 +34,7 @@ Root the Box supports MySQL, SQLite, and Postgres. However, it is recommended th
 This should create a file in `./files/rootthebox.cfg` with the default config; please note that this the `./files/` directory is the only directory that the application user needs access to. These directories can also be optionally changed via the command line interface or thru the config file.
 
 * Find the __[Database]__ section, and edit settings accordingly.
-* Be sure to add whitelist any IP addresses that need access to the admin interface. This can be done by editing the __admin_ips__ setting, in the __[Server]__ section.
+* Be sure to whitelist any IP addresses that need access to the admin interface. This can be done by editing the __admin_ips__ setting, in the __[Server]__ section.
 * Ensure that __origin__ is set correctly under the __[Server]__ section, this will be used for websocket connections; if any real-time features are not working properly (notifications, scoreboards, etc) this setting is most likely incorrect.
 
 Edit any other applicable settings, please note that you can also modify some settings from the administrative web interface later. For an explanation of each settings please see the [configuration details](https://github.com/moloch--/RootTheBox/wiki/Configuration-File-Details) page.
