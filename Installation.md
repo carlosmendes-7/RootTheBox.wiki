@@ -60,4 +60,6 @@ If you run into problems and need to debug here are some useful commands to help
 * Increase the verbosity of  the logs: ```rootthebox.py --start --logging=debug```
 * All of the above: ```rootthebox.py --start --debug --logging=debug```
 * All of the above and log SQL queries: ```rootthebox.py --start --debug --logging=debug --log_sql```
-* Write the logs to a file ```rootthebox.py --start --logging=debug --log_file_prefix=./files/rtb.log```
+* Write the logs to a file:
+
+```rootthebox.py --start --logging=debug --log_file_prefix=./files/rtb.log```
