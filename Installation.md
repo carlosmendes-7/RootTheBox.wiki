@@ -1,12 +1,12 @@
 # Ubuntu/Debian
 
 ## Installing Git
-1. __sudo apt-get install git__
-* Clone the Github repo, __git clone git://github.com/moloch--/RootTheBox.git__
-* Switch into the repo directory, __cd RootTheBox__
+1. ```sudo apt-get install git```
+* Clone the Github repo, ```git clone git://github.com/moloch--/RootTheBox.git```
+* Switch into the repo directory, ```cd RootTheBox```
 
 ## Install Dependancies 
-1. Run the dependency installation script, __sudo ./setup/depends.sh__ follow on screen prompts
+1. Run the dependency installation script, ```sudo ./setup/depends.sh``` follow on screen prompts
 
 If you are on any operating system other than Ubuntu/Debian, you will need to install the [dependancies](https://github.com/moloch--/RootTheBox/wiki/Dependancies) manually, or at least until I get around to improving the setup script. 
 
@@ -14,13 +14,14 @@ If you are on any operating system other than Ubuntu/Debian, you will need to in
 Root the Box supports MySQL, SQLite, and Postgres. However, it is recommended that you use MySQL.
 
 ### MySQL
-1.  Login to mysql **mysql -u root -p**
-* Create a local user __create user '\<user\>'@'localhost' identified by '\<password\>';__   Remember your \<user\> and \<password\>, we'll need these later.
-* Create the database __create database rootthebox;__
-* Setup database permissions __grant all on rootthebox.* to '\<user\>'@'localhost';__
+1.  Login to mysql ```mysql -u root -p```
+* Create a local user ```create user '\<user\>'@'localhost' identified by '\<password\>';```   Remember your \<user\> and \<password\>, we'll need these later.
+* Create the database ```create database rootthebox;```
+* Setup database permissions ```grant all on rootthebox.* to '\<user\>'@'localhost';```
+* Clear your MySQL history ```echo "" > ~/.mysql_history```
 
 ### Postgres
-1. You will need to install the Python Postgres driver, this _is not_ automatically installed by the setup scripts, you can easily install it using __sudo pip install py-postgresql__
+1. You will need to install the Python Postgres driver, this _is not_ automatically installed by the setup scripts, you can easily install it using ```sudo pip install py-postgresql```
 * Updated your configuration file accordingly
 
 ### SQLite
@@ -29,9 +30,9 @@ Root the Box supports MySQL, SQLite, and Postgres. However, it is recommended th
 ## Application Configuration
 * First create a default configuration file by executing the following command:
 
-`./rootthebox.py --save` 
+```./rootthebox.py --save``` 
 
-This should create a file in `./files/rootthebox.cfg` with the default config; please note that this the `./files/` directory is the only directory that the application user needs write-access to. These directories can also be optionally changed via the command line interface or thru the config file.
+This should create a file in ```./files/rootthebox.cfg``` with the default config; please note that this the `./files/` directory is the only directory that the application user needs write-access to. These directories can also be optionally changed via the command line interface or thru the config file.
 
 * Find the __[Database]__ section, and edit settings accordingly.
 * Be sure to whitelist any IP addresses that need access to the admin interface. This can be done by editing the __admin_ips__ setting, in the __[Server]__ section.
