@@ -1,73 +1,49 @@
+By default Root the Box looks for a configuration file in ```./files/rootthebox.cfg``` if none exists, a default configuration is used. To write the default configuration to disk run the command ```rootthebox.py --save```. This command can also be used to save any additional command line options to the config file. For example ```rootthebox.py --save --logging=debug``` will write the logging setting into the config file. Command line arguments always take precedence over settings stored in the configuration file.
+
+
 #[Server]
 ###port
 > Integer [1 - 65535]
 
 The Web server is bound to this listen port, default is 8888 but you'll most likely want to change this for production deployments. Keep in mind that websockets will need to connect-back to this port too, so take care if  you're planning to deploy Root the Box behind a reverse proxy.
 
-###debug
-> Boolean
-
-This enables/disables debug mode. With debug mode on the server will provide stack traces and other debugging information when errors occur. It is important to set this value to __False__ for all production deployments.
-
-###bootstrap
-> String [development | production]
-
-This determines what kind of data __./rootthebox.py --create-tables__ generates, with production bootstrap the administrator account is based on user input, there is no default administrative user or password when this is used. When a development bootstrap is performed the database is initialized with a default user __admin__ with a password of __nimda123__. _It is imperative to set this to value to **production** for production deployments._
-
-###domain
+###origin
 > String 
 
-Set __domain__ to your local IP/hostname, this is the address websockets will connect to, by default this is set to __auto__ which will attempt to resolve your local IP automatically, however this isn't always reliable and it is recommended that you configure this setting manually.
+Set __origin__ to your local IP/hostname with a `ws://` prefix, for example if your server's address is 192.168.1.1 and you're running the application on port 80, this setting should be ```ws://192.168.1.1```. This value is that websocket connections will be validated against so it's important to get it right!
 
 ###theme
 > String
 
 Default theme .css file, these are located in __static/css/themes/__.
 
-#[Logging]
-
-###console_level
-> String [noset | debug | info | warn | error]
-
-Sets the log level for the console / terminal, the default level is __debug__.
-
-###file_logs
-> Boolean
-
-Enable/disable file logs.
-
-###file_level
-> String [noset | debug | info | warn | error]
-
-Set logging level for the file output; if __file_logs__ is set to __True__.
-
-
-###logfile
-> String
-
-Path to output file for logs; if __file_logs__ is set to __True__.
-
-###enable_logviewer
-> Boolean
-
-Allow admins to view logged information from the administrative Web UI.
-
-#[Ssl]
-###use_ssl
+###ssl
 > Boolean
 
 Enable/disable SSL server, you'll need to manually setup an HTTP/302 to HTTPS if you want it.
 **NOTE:** Enabling this feature also enables the Strict-Transport-Security HTTP header! 
 
-###certificate_file
+###certfile
 > String
 
 Certificate file path (e.g. __./foo.crt__)
 
-###key_file
+###keyfile
 > String
 
 Key file path (e.g. __./bar.key__)
+
+###x_headers
+> Boolean
+
+When __x-headers__ is set to __True__, the application will honor the real IP address provided by a load balancer in the _X-Real-Ip_ or _X-Forwarded-For_ HTTP header.
+
+__NOTE:__ This can affect the admin IP address security restrictions; if you enable this setting it is important that clients cannot directly send requests to the application, or they can manually add an arbitrary _X-Forwarded-For_ header. 
+
+###admin_ips
+> List of Strings ['IP Address', 'IPAddress2']
+
+Comma separated list of IPs that can access the administrative web interface, for example: ```admin_ips = ['127.0.0.1', '192.168.0.25', '10.34.0.2']```.
 
 #[Cache]
 ###memcached_host
@@ -85,18 +61,6 @@ The memcached listen port
 
 The number of seconds each session can be alive without activity.
 
-#[Security]
-###admin_ips
-> String [IP Address, IPAddress2]
-
-Comma separated list of IPs that can access the administrative web interface, for example: __admin_ips = 127.0.0.1,192.168.0.25,10.34.0.2__.
-
-###x-headers
-> Boolean
-
-When __x-headers__ is set to __True__, the application will honor the real IP address provided by a load balancer in the _X-Real-Ip_ or _X-Forwarded-For_ HTTP header.
-
-__NOTE:__ This can affect the admin IP address security restrictions; if you enable this setting it is important that clients cannot directly send requests to the application, or they can manually add an arbitrary _X-Forwarded-For_ header. 
 
 #[Recaptcha]
 
@@ -105,47 +69,42 @@ __NOTE:__ This can affect the admin IP address security restrictions; if you ena
 
 Enable/disable the use of ReCAPTCHA for updating user bank account passwords.
 
-###private_key
+###recaptcha_api_key
 > String
 
 Recaptcha private key; get one at [http://recaptcha.com](http://recaptcha.com).
 
 #[Database]
-###dialect
+###sql_dialect
 > String [mysql | postgresql | sqlite]
 
 The determines the database type, Root the Box supports __mysql__, __postgresql__, or __sqlite__; defaults to __mysql__ if an invalid dialect is used.
 
-###name
+###sql_database
 > String
 
 This is the name of the database the application should connect to. If SQLite is used, this will be the filename of the database.
 
-###host
+###sql_host
 > String
 
 The database hostname.
 
-###user
+###sql_user
 > String
 
 The database user, leave blank or set to __RUNTIME__ if you want to prompt for credentials when the application starts, this keeps sensitive db credentials out of plain-text config files, and is recommended for production. This setting is not used for SQLite databases.
 
-###password
+###sql_password
 > String
 
 The database user's password, leave blank or set to __RUNTIME__ if you want to prompt for credentials when the application starts, this keeps sensitive db credentials out of plain-text config files, and is recommended for production. This setting is not used for SQLite databases.
 
 
-###orm_sql
+###log_sql
 > Boolean
 
 Set this to __True__ to log SQL queries made by the ORM, these queries may contain sensitive information!  Enable only when you need to debug problems. _Very verbose_ when enabled.
-
-###bot_sql
-> Boolean
-
-Set this to __True__ to log SQL queries made by the ORM to the botnet in-memory database.  Enable only when you need to debug problems. _Very verbose_ when enabled.
 
 #[Game]
 ###game_name
