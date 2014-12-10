@@ -31,7 +31,7 @@ Root the Box supports MySQL, SQLite, and Postgres. However, it is recommended th
 
 `./rootthebox.py --save` 
 
-This should create a file in `./files/rootthebox.cfg` with the default config; please note that this the `./files/` directory is the only directory that the application user needs access to. These directories can also be optionally changed via the command line interface or thru the config file.
+This should create a file in `./files/rootthebox.cfg` with the default config; please note that this the `./files/` directory is the only directory that the application user needs write-access to. These directories can also be optionally changed via the command line interface or thru the config file.
 
 * Find the __[Database]__ section, and edit settings accordingly.
 * Be sure to whitelist any IP addresses that need access to the admin interface. This can be done by editing the __admin_ips__ setting, in the __[Server]__ section.
