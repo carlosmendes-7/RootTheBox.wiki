@@ -54,7 +54,7 @@ If everything seems to be working move on to the [game setup](https://github.com
 
 ## Debugging
 
-If you run into problems and need to debug here are some useful commands to help, **be warned running the application in debug mode removed certain security features**.
+If you run into problems and need to debug here are some useful commands to help, **be warned running the application in debug mode will remove certain security features**
 
 * Start the application in debug mode: ```rootthebox.py --start --debug```
 * Increase the verbosity of  the logs: ```rootthebox.py --start --logging=debug```
