@@ -68,7 +68,7 @@ You may wish to use [Nginx](http://nginx.com/) in front of Root the Box; this ca
 
 ## Debugging
 
-If you run into problems and need to debug here are some useful commands to help, **be warned running the application in debug mode will remove certain security features**
+If you run into problems and need to debug here are some useful commands to help, **be warned running the application in debug mode will disable certain security features**
 
 * Start the application in debug mode: ```rootthebox.py --start --debug```
 * Increase the verbosity of  the logs: ```rootthebox.py --start --logging=debug```
