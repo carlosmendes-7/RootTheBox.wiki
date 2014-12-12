@@ -3,12 +3,13 @@
 * Memcached / libmemcached
 
 # Python Dependancies 
-1. Tornado 3.x
+1. Tornado
 * PBKDF2
 * SQLAlchemy
 * pylibmc
 * defusedxml
 * netaddr
 * nose
+* future
 
 _You can use **setup/python-depends.sh** to install these if you have **pip** on your system_
