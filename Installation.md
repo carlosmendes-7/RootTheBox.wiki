@@ -52,6 +52,19 @@ Edit any other applicable settings, please note that you can also modify some se
 
 If everything seems to be working move on to the [game setup](https://github.com/moloch--/RootTheBox/wiki/Game-Setup-Tutorial).
 
+## Pypy _(optional)_
+
+Root the Box runs well on the [Pypy](http://pypy.org/) v2.4 (Python 2.7.x) JIT Python implementation. You can find [instructions here](http://pypy.readthedocs.org/en/latest/build.html) for building the latest version of Pypy on your platform. Please note the you will need to install the [dependancies](https://github.com/moloch--/RootTheBox/wiki/Dependancies) into Pypy's site-packages; this is easy to do if you install Pip into Pypy's directory, for example:
+
+```
+$ curl -O https://raw.githubusercontent.com/pypa/pip/master/contrib/get-pip.py
+$ ./pypy-2.1/bin/pypy get-pip.py
+$ ./pypy-2.1/bin/pip install tornado
+```
+
+## Nginx _(optional)_
+
+You may wish to use [Nginx](http://nginx.com/) in front of Root the Box; this can be useful for a variety of things. For example we can offload serving static content to Nginx, there is a sample Nginx config file distributed with Root the Box in the `setup/` directory. However, you may need to make modifications depending on your platform. If you do use Nginx it is important to firewall off Root The Box's listen port so that it can only talk to Nginx, and enable `x_headers` in your Root the Box configuration. 
 
 ## Debugging
 
