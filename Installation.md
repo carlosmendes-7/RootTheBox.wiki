@@ -54,12 +54,12 @@ If everything seems to be working move on to the [game setup](https://github.com
 
 ## Pypy _(optional)_
 
-Root the Box runs well on the [Pypy](http://pypy.org/) v2.4 (Python 2.7.x) JIT Python implementation. You can find [instructions here](http://pypy.readthedocs.org/en/latest/build.html) for building the latest version of Pypy on your platform. Please note the you will need to install the [dependancies](https://github.com/moloch--/RootTheBox/wiki/Dependancies) into Pypy's site-packages; this is easy to do if you install Pip into Pypy's directory, for example:
+Root the Box runs well on the [Pypy](http://pypy.org/) v2.4 (Python 2.7.x) JIT Python implementation. You can find [instructions here](http://pypy.readthedocs.org/en/latest/build.html) for building the latest version of Pypy on your platform. There are also binary releases available [here](http://pypy.org/download.html). Please note the you will need to install the [dependancies](https://github.com/moloch--/RootTheBox/wiki/Dependancies) into Pypy's site-packages; this is easy to do if you install Pip into Pypy's directory, for example:
 
 ```
 $ curl -O https://raw.githubusercontent.com/pypa/pip/master/contrib/get-pip.py
-$ ./pypy-2.1/bin/pypy get-pip.py
-$ ./pypy-2.1/bin/pip install tornado
+$ ./pypy-2.4/bin/pypy get-pip.py
+$ ./pypy-2.4/bin/pip install tornado
 ```
 
 ## Nginx _(optional)_
