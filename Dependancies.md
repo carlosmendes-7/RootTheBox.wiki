@@ -6,7 +6,7 @@
 1. Tornado
 * PBKDF2
 * SQLAlchemy
-* pylibmc
+* python-memcached
 * defusedxml
 * netaddr
 * nose
