@@ -1,4 +1,4 @@
-Please ensure pull requests adhere to the following guidelines.
+Please ensure pull requests adhere to the following guidelines, it's okay to deviate from them but please have a good reason to do so!
 
 # Coding Styles
 * PEP8 is the standard coding style, and should rarely be deviated from. It is recommended that you use a development environment that supports a PEP8 linter to keep your code clean as you work, and will remove the need for refactoring code later.
