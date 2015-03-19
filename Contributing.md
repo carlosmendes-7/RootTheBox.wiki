@@ -16,7 +16,7 @@ Please ensure pull requests adhere to the following guidelines.
 * Raw output may *never* be used when constructing templates.
 * Data URIs (`data:`) may *never* be allowed as a content source by the CSP.
 * All HTTP responses *must* implement standard HTTP security-headers (e.g. `Content-Type-Options`, etc).
-* *Never* use single quotes `'` instead use the HTLM entity version `&#x27;`
+* *Never* use single quotes `'` instead use the HTLM entity version `&#x27;` this is to help prevent HTML encoding problems, and avoid dangling markup injection attacks.
 
 ### Database Security
 * *Never* disclose primary keys (e.g. `id`) for database objects, instead use a UUID.
