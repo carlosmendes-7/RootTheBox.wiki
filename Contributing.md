@@ -1,7 +1,7 @@
 Please ensure pull requests adhere to the following guidelines.
 
 # Coding Styles
-* PEP8 is the standard coding style, and should rarely be deviated from. It is recommended that you use a development environment with a linter so keep your code clean as you work, and will remove the need for refactoring code later.
+* PEP8 is the standard coding style, and should rarely be deviated from. It is recommended that you use a development environment that supports a PEP8 linter to keep your code clean as you work, and will remove the need for refactoring code later.
 * As a general rule of thumb, functions should be fewer than ~15-20 lines of code, if a function is longer consider refactoring the code.
 
 # Secure Coding Practices
