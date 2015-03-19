@@ -27,4 +27,4 @@ Please ensure pull requests adhere to the following guidelines.
 ### Filesystem Security
 * *Never* include user controlled data when constructing file paths.
 * *Always* assume the `files/` directory is the only writable directory by the application at runtime. 
-* *Never* alter the applciation's current working directory.
+* *Never* alter the application's current working directory.
