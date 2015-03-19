@@ -1,0 +1,24 @@
+Please ensure pull requests adhere to the following guidelines.
+
+# Coding Styles
+* PEP8 is the standard coding style, and should rarely be deviated from.
+
+# Secure Coding Practices
+### Cross-domain Protections
+* GET requests may *never* alter application state.
+* POST requests *must* contain a CSRF token.
+* WebSockets *must* implement the `check_origin` method. This method is implemented by `handlers.WebSocketBaseHandler` for convince.
+
+### Content Security
+* All HTTP responses *must* implement a `Content-Security-Policy`. This policy may *never* allow unsafe content sources (e.g. `unsafe-inline`).
+* Avoid placing user controlled variables within HTML tag attributes, even when escaped.
+* Raw output may *never* be used when constructing templates.
+* Data URIs (`data:`) may *never* be allowed as a content source by the CSP.
+* All HTTP responses *must* implement standard HTTP security-headers (e.g. `Content-Type-Options`, etc).
+* *Never* use single quotes `'` instead use the HTLM entity version `&#x27;`
+
+### Database Security
+* *Never* disclose primary keys (e.g. `id`) for database objects, instead use a UUID.
+* *Never* directly query the database, always use SQLAlchemy for database access.
+* Use the most narrowly scoped query methods whenever possible (e.g. `by_team_and_uuid` instead of `by_uuid`).
+* Unscoped database queries (e.g. `by_id`, `by_uuid`) and similar methods *must* be marked with the `@dangerous` decorator. These methods should only ever be called from handlers that require the `admin` permission.
