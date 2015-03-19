@@ -23,3 +23,7 @@ Please ensure pull requests adhere to the following guidelines.
 * *Never* directly query the database, always use SQLAlchemy for database access.
 * Use the most narrowly scoped query methods whenever possible (e.g. `by_team_and_uuid` instead of `by_uuid`).
 * Unscoped database queries (e.g. `by_id`, `by_uuid`) and similar methods *must* be marked with the `@dangerous` decorator. These methods should only ever be called from handlers that require the `admin` permission.
+
+### Filesystem Security
+* *Never* include user controlled data when constructing file paths.
+* *Always* assume the `files/` directory is the only writable directory by the application at runtime. 
