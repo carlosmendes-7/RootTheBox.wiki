@@ -5,7 +5,7 @@ Please ensure pull requests adhere to the following guidelines.
 * As a general rule of thumb, functions should be fewer than ~15-20 lines of code, if a function is longer consider refactoring the code.
 
 # Secure Coding Practices
-### Cross-domain Protections
+### Cross-domain Security
 * GET requests may *never* alter application state.
 * POST requests *must* contain a CSRF token.
 * WebSockets *must* implement the `check_origin` method. This method is implemented by `handlers.WebSocketBaseHandler` for convince.
