@@ -5,6 +5,7 @@ Please ensure pull requests adhere to the following guidelines, it's okay to dev
 * As a general rule of thumb, functions should be fewer than ~15-20 lines of code, if a function is longer consider refactoring the code.
 * All non-trival functions and classes should contain docstrings.
 * Please create a new branch for your edits (bug fixes, features, etc) and choose an appropriate branch name so we can keep everything nice and organized.
+* Do not use single character variable names.
 
 # Secure Coding Practices
 ### Cross-domain Security
