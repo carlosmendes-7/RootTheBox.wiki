@@ -12,7 +12,7 @@ Please ensure pull requests adhere to the following guidelines, it's okay to dev
 ### Cross-domain Security
 * GET requests may *never* alter application state.
 * POST requests *must* contain a CSRF token.
-* WebSockets *must* implement the `check_origin` method. This method is implemented by `handlers.WebSocketBaseHandler` for convince.
+* WebSockets *must* implement the `check_origin` method. This method is implemented by `handlers.WebSocketBaseHandler` for convenience.
 
 ### Content Security
 * All HTTP responses *must* implement a `Content-Security-Policy`. This policy may *never* allow unsafe content sources (e.g. `unsafe-inline`).
