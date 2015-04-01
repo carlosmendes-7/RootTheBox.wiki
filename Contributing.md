@@ -29,6 +29,6 @@ Please ensure pull requests adhere to the following guidelines, it's okay to dev
 * Unscoped database queries (e.g. `by_id`, `by_uuid`) and similar methods *must* be marked with the `@dangerous` decorator. These methods should only ever be called from handlers that require the `admin` permission.
 
 ### Filesystem Security
-* *Never* include user controlled data when constructing file paths.
+* *Never* include user controlled data when constructing file paths (no don't try to sanitize it).
 * *Always* assume the `files/` directory is the only writable directory by the application at runtime. 
 * *Never* alter the application's current working directory.
