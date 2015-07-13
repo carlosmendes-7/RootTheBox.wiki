@@ -15,10 +15,12 @@ Please ensure pull requests adhere to the following guidelines, it's okay to dev
 * WebSockets *must* implement the `check_origin` method. This method is implemented by `handlers.WebSocketBaseHandler` for convenience.
 
 ### Content Security
-* All HTTP responses *must* implement a `Content-Security-Policy`. This policy may *never* allow unsafe content sources (e.g. `unsafe-inline`).
+* All HTTP responses *must* implement a `Content-Security-Policy`. 
+* The CSP may *never* allow unsafe content sources (e.g. `unsafe-inline`).
+* The CSP may *never* contain wildcard sources (e.g. `*.googleapis.com`)
+* Data URIs (`data:`) may *never* be allowed as a content source by the CSP.
 * Avoid placing user controlled variables within HTML tag attributes, even when escaped.
 * Raw output may *never* be used when constructing templates.
-* Data URIs (`data:`) may *never* be allowed as a content source by the CSP.
 * All HTTP responses *must* implement standard HTTP security-headers (e.g. `Content-Type-Options`, etc).
 * *Never* use single quotes `'` inside HTML templates, instead use the HTLM entity version `&#x27;` this is to help prevent contextual HTML encoding errors and limit potential dangling markup injection attacks.
 
