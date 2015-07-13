@@ -15,7 +15,7 @@ Please ensure pull requests adhere to the following guidelines, it's okay to dev
 * WebSockets *must* implement the `check_origin` method. This method is implemented by `handlers.WebSocketBaseHandler` for convenience.
 
 ### Content Security
-* All HTTP responses *must* implement a `Content-Security-Policy`. 
+* All HTTP responses *must* implement a `Content-Security-Policy` (CSP). 
 * The CSP may *never* allow unsafe content sources (e.g. `unsafe-inline`).
 * The CSP may *never* contain wildcard sources (e.g. `*.googleapis.com`)
 * Data URIs (`data:`) may *never* be allowed as a content source by the CSP.
