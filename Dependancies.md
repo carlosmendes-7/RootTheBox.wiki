@@ -1,9 +1,11 @@
 # Dependancies
-1. MySQL, SQLite, or Postgres (depending on your configuration)
+
+* MySQL, SQLite, or Postgres (depending on your configuration)
 * Memcached / libmemcached
 
-# Python 2.7.x Dependancies 
-1. `tornado`
+# Python 2.7.x/3.x Dependancies 
+
+* `tornado`
 * `pbkdf2`
 * `mysql-python` or `pypostgresql`
 * `sqlalchemy`
@@ -13,4 +15,4 @@
 * `nose`
 * `future`
 
-_You can use **setup/python-depends.sh** to install these if you have **pip** on your system_
+_You can use **setup/python-depends.sh** or **setup/python3-depends.sh** to install these if you have **pip** on your system_
