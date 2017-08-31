@@ -43,7 +43,7 @@ __NOTE:__ This can affect the admin IP address security restrictions; if you ena
 ### admin_ips
 > List of Strings ['IP Address', 'IPAddress2']
 
-Comma separated list of IPs that can access the administrative web interface, for example: ```admin_ips = ['127.0.0.1', '192.168.0.25', '10.34.0.2']```.
+Comma separated list of IPs that can access the administrative web interface, for example: ```admin_ips = ['127.0.0.1', '192.168.0.25', '10.34.0.2']```. By default only `127.0.0.1` is allowed to access the admin interface.
 
 # [Cache]
 ### memcached_host
