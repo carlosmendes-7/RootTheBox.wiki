@@ -15,7 +15,7 @@ A box is a collection of flags representing some type of information the team is
 See [creating boxes](https://github.com/moloch--/RootTheBox/wiki/How-to-Create-a-Box) for details on creating new boxes.
 
 ## Flags (Questions)
-A flag is a question the teams must answer or some information the that must be retrieved. Teams are rewarded with money / points once they successfully capture a flag.  Flags can have hints or apply penalties.
+A flag is a question the teams must answer or some information that must be retrieved. Teams are rewarded with money / points once they successfully capture a flag.  Flags can have hints or apply penalties.
 
 See [creating flags](https://github.com/moloch--/RootTheBox/wiki/How-to-Create-a-Flag) for details on creating new flags.
 
