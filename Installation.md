@@ -66,7 +66,11 @@ $ ./pypy-2.4/bin/pip install tornado
 
 ## Nginx _(optional)_
 
-You may wish to use [Nginx](http://nginx.com/) in front of Root the Box; this can be useful for a variety of things. For example we can offload serving static content to Nginx, there is a sample Nginx config file distributed with Root the Box in the `setup/` directory. However, you may need to make modifications depending on your platform. If you do use Nginx it is important to firewall off Root The Box's listen port so that it can only talk to Nginx, and enable `x_headers` in your Root the Box configuration. 
+You may wish to use [Nginx](http://nginx.com/) in front of Root the Box; this can be useful for a variety of things. For example we can offload serving static content to Nginx, there is a sample Nginx config file distributed with Root the Box in the `setup/` directory. However, you may need to make modifications depending on your platform. If you do use Nginx it is important to firewall off Root The Box's listen port so that it can only talk to Nginx, and enable `x_headers` in your Root the Box configuration.
+
+## Avatar Packs _(optional)_
+
+Some preformatted Avatar images have been assembled to make getting started a little easier: [Marvel User Pack](https://drive.google.com/open?id=100my3UEBXAFDHAAsl-5By5TPk6JrZ1LO}) and [Assorted Team Pack](https://drive.google.com/open?id=1aeAeAuNulJVd2w5ADhBlmP1WqdpzDpjz) (pw: rootthebox).  Extract the packs into the relevant box or team directories under files/avatars.
 
 ## Debugging
 
