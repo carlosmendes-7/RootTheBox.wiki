@@ -70,7 +70,7 @@ You may wish to use [Nginx](http://nginx.com/) in front of Root the Box; this ca
 
 ## Avatar Packs _(optional)_
 
-Some preformatted Avatar images have been assembled to make getting started a little easier: [Marvel User Pack](https://drive.google.com/open?id=100my3UEBXAFDHAAsl-5By5TPk6JrZ1LO}) and [Assorted Team Pack](https://drive.google.com/open?id=1aeAeAuNulJVd2w5ADhBlmP1WqdpzDpjz) ```(pw: rootthebox)```.  Extract the packs into the relevant box or team directories under ```files/avatars```.
+Some preformatted Avatar images have been assembled to make getting started a little easier: [Marvel User Pack](https://drive.google.com/open?id=100my3UEBXAFDHAAsl-5By5TPk6JrZ1LO}) and [Assorted Team Pack](https://drive.google.com/open?id=1aeAeAuNulJVd2w5ADhBlmP1WqdpzDpjz) ```(pw: rootthebox)```.  Extract the packs into the relevant user or team directories under ```files/avatars```.
 
 ## Debugging
 
