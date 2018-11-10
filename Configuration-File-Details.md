@@ -2,10 +2,20 @@ By default Root the Box looks for a configuration file in ```./files/rootthebox.
 
 
 # [Server]
-### port
+### listen_port
 > Integer [1 - 65535]
 
 The Web server is bound to this listen port, default is 8888 but you'll most likely want to change this for production deployments. Keep in mind that websockets will need to connect-back to this port too, so take care if  you're planning to deploy Root the Box behind a reverse proxy.
+
+### listen_address
+> String
+
+Attach to which interface. 0.0.0.0 implies all available.
+
+### session_age
+> Integer [seconds]
+
+The number of seconds each session can be alive without activity. Default: 3600
 
 ### origin
 > String 
@@ -43,7 +53,43 @@ __NOTE:__ This can affect the admin IP address security restrictions; if you ena
 ### admin_ips
 > List of Strings ['IP Address', 'IPAddress2']
 
-Comma separated list of IPs that can access the administrative web interface, for example: ```admin_ips = ['127.0.0.1', '192.168.0.25', '10.34.0.2']```. By default only `127.0.0.1` is allowed to access the admin interface.
+Comma separated list of IPs that can access the administrative web interface, for example: ```admin_ips = ['127.0.0.1', '192.168.0.25', '10.34.0.2']```. By default only `127.0.0.1` is allowed to access the admin interface.  Use empty list to allow all ip addresses.
+
+# [Application]
+### debug
+> Boolean
+
+Start the application in debugging mode.
+
+### autostart_game
+> Boolean
+
+Start the game automatically
+
+### avatar_dir
+> String
+
+The directory to store avatar files.  Default "./files/avatars"
+
+### share_dir
+> String
+
+The directory to store shared files.  Default "./files/shares"
+
+### flag_attachment_dir
+> String
+
+The directory to store flag attachment files. Default "./files/flag_attachments"
+
+### source_code_market_dir
+> String
+
+The directory to store source code market files. Default "./files/source_code_market"
+
+### game_materials_dir
+> String
+
+The directory to store applications, docs, and other materials for the game.  Default "./files/game_materials"
 
 # [Cache]
 ### memcached_host
@@ -56,14 +102,7 @@ The memcached host
 
 The memcached listen port
 
-### session_age
-> Integer [seconds]
-
-The number of seconds each session can be alive without activity.
-
-
 # [Recaptcha]
-
 ### use_recaptcha
 > Boolean
 
@@ -90,6 +129,11 @@ This is the name of the database the application should connect to. If SQLite is
 
 The database hostname.
 
+### sql_port
+> Integer [1 - 65535]
+
+The database tcp port
+
 ### sql_user
 > String
 
@@ -112,37 +156,80 @@ Set this to __True__ to log SQL queries made by the ORM, these queries may conta
 
 The game name which appears in Web UI. This can also be configured in the administrative interface.
 
+### ctf_logo
+> String
 
-### public_teams
-> Boolean
+The image displayed on the welcome page.
 
-Allow users to create their own teams, if this is disabled an administrator must create teams for users to join. This can also be configured in the administrative interface.
+### ctf_tagline
+> String
 
-
-### max_team_size
-> Integer [0 < ]
-
-The maximum number of players which can join any one team. This can also be configured in the administrative interface.
+The tagline displayed on the welcome page.  Default "A Game of Hackers"
 
 ### restrict_registration
 > Boolean
 
 Require a registration tokens when creating an account, registration tokens are created in the administrative interface, and must be distributed manually to players. Enable this if you need to control the number of accounts players can create. This can also be configured in the administrative interface.
 
-### use_black_market
+### public_teams
 > Boolean
 
-Enable/disable use of the black market unlock features, this includes the Federal Reserve, SWAT, and the Source Code Market. This can also be configured in the administrative interface.
+Allow users to create their own teams, if this is disabled an administrator must create teams for users to join. This can also be configured in the administrative interface.
+
+### max_team_size
+> Integer [0 < ]
+
+The maximum number of players which can join any one team. This can also be configured in the administrative interface.
+
+### teams
+> Boolean
+
+Enabling this feature will set the game and scoreboard up for team competitive play (Team Mode).  If this option is disabled, the game is set up for individual competitive play (Player Mode). This can also be configured in the administrative interface.
+
+### show_mvp
+> Boolean
+
+Enabling this feature will display the player MVP scoreboard.  Any player that has contributed points to the team will be displayed.  If this option is disabled, the MVP Scoreboard will be hidden.  This can also be configured in the administrative interface.
+
+### team_sharing
+> Boolean
+
+Enabling this feature will allow players to share code (pastebin) and files in-game.  Disabling this feature will remove these options from the Tools Menu. This can also be configured in the administrative interface.
+
+### hints_taken
+> Boolean
+
+Enabling this feature will display the number of hints taken on the scoreboard by a team or player.  Useful when hints are free.  A lower hint count is used for sorting when scores or flags are equal.  Disabling this option will remove the hint count from the scoreboard.  This can also be configured in the administrative interface.
+
+### global_notification
+> Boolean
+
+Enabling this feature will send flag and level unlock notifications to all players in the game.  Disabling this option will limit those notifications to team members.  This can also be configured in the administrative interface.
+
+### min_user_password_length
+> Integer
+
+Restrict players user password to this length.  This can also be configured in the administrative interface.
+
+### banking
+> Boolean
+
+Enabling this feature will set the game to use a money based scoring system.  If this option is disabled, the game uses a points based scoring system.  This can also be configured in the administrative interface.
+
+### max_password_length
+> Integer [0 < ]
+
+The number of chars a user can have for their "bank password".  This can also be configured in the administrative interface.
 
 ### use_bots
 > Boolean
 
 Enable/disable botnet the features. This can also be configured in the administrative interface.
 
-### whitelist_box_ips
-> Boolean
+### botnet_db
+> String
 
-Whitelist the IPs bots can connect from, enable this if you know all of the IPs of your boxes ahead of time and want additional restrictions on where bots can connect from.
+Botnet database path.  Default: "files/botnet.db"
 
 ### bot_reward
 > Integer [0 < ]
@@ -154,21 +241,92 @@ Reward amount for each bot per interval.
 
 Award botnets every so many minutes.
 
+### use_black_market
+> Boolean
+
+Enable/disable use of the black market unlock features, this includes the Federal Reserve, SWAT, and the Source Code Market. This can also be configured in the administrative interface.
+
+### password_upgrade_cost
+> Integer [0 < ]
+
+This is the amount a player must pay to upgrade their bank password's hashing algorithm; each subsequent purchase is also increased by this amount.  This can also be configured in the administrative interface.
+
+### bribe_cost
+> Integer
+
+This is the amount a player must pay to 'SWAT' another player's account.  Subsequent SWATs of the same player are also increased by this amount each time.  This can also be configured in the administrative interface.
+
+### starting_team_money
+> Integer
+
+The starting money for a new team when using banking.
+
+### whitelist_box_ips
+> Boolean
+
+Whitelist the IPs bots can connect from, enable this if you know all of the IPs of your boxes ahead of time and want additional restrictions on where bots can connect from.
+
+### story_mode
+> Boolean
+
+Enabling this feature will set the game to follow the storyline of Morris, an employer that sends 'secure communique' and assigns missions. Designed primarily for use with the Banking System.  Disabling this option will skip the storyline and give the player an instant capture message.  This can also be configured in the administrative interface.
+
+### hide_scoreboard
+> Boolean
+
+For non-competitive games, hide the scoreboard menu.
+
+### dynamic_flag_value
+> Boolean
+
+Enabling this feature will decrease the reward for a flag based on the number of captures.  If this option is disabled, the flag value remains consistent as other players capture it.  This can also be configured in the administrative interface.
+
+### flag_value_decrease
+> Integer [0-100]
+
+When dynamic_flag_value is True, decrease flag reward by this percent per capture.  This can also be configured in the administrative interface.
+
+### penalize_flag_value
+> Boolean
+
+Enabling this feature will apply a penalty for incorrect capture attempts.  The penalty is an instant deduction from the score, not a decrease in the flag value. If this option is disabled, there is no cost for submitting incorrect flags.  This can also be configured in the administrative interface.
+
+### flag_penalty_cost
+> Integer
+
+Penalize the score by this percent of the flag value for each incorrect attempt (applied after dynamic scoring if enabled). Maximum Penalty is determined as (stop - start) * cost.  This can also be configured in the administrative interface.
+
+### flag_start_penalty
+> Integer
+
+When to start applying the penalty.  For example, you may want the first incorrect attempt to be free, but penalize subsequent attempts.  1 = deduct on & after 1st attempt 2 = deduct on & after 2nd attempt and so on ...  Maximum Penalty is determined as<br/>(stop - start) * cost.  This can also be configured in the administrative interface.
+
+### flag_stop_penalty
+> Integer
+
+When to stop applying the penalty.  For example, you may want to only penalize a certain total of the flags value and allow any further attempts to be free, thus allowing all flags to have some value.  4 = stop on & after 4th attempt 5 = stop on & after 5th attempt and so on ...  Maximum Penalty is determined as<br/>(stop - start) * cost.  This can also be configured in the administrative interface.
+
+### default_theme
+> String
+
+The default css theme
+
+### allow_user_to_change_theme
+> Boolean
+
+Allowed the user to change their CSS theme.
+
+### rank_by
+> String
+
+This selection determines the method by which the scoreboard is primarily ranked.  When the primary ranking is equal, other values are used bases on this selection:  1. points/money ▲, hints ▼, flags ▲  2. flags ▲, points/money ▲, hints ▼  This can also be configured in the administrative interface.
+
+### max_pastebin_size
+> Integer [0-4096]
+
+This is the the limit of characters allowed for a pastebin post.  This can also be configured in the administrative interface.
+
 ### history_snapshot_interval
 > Integer [minutes]
 
 Take game snapshots for history graphs every so many minutes, this data is used to generate the history graphs on the scoreboard.
-
-### max_password_length = 7
-> Integer [0 < ]
-
-The number of chars a user can have for their "bank password".
-
-###password_upgrade_cost
-> Integer [0 < ]
-
-Upgrade base costs.
-
-### bribe_cost
-
-This is for SWAT requests
