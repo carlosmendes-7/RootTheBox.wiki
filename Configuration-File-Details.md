@@ -174,12 +174,12 @@ Require a registration tokens when creating an account, registration tokens are 
 ### public_teams
 > Boolean
 
-Allow users to create their own teams, if this is disabled an administrator must create teams for users to join. This can also be configured in the administrative interface.
+Allow users to create their own teams, if this is disabled an administrator must create teams for users to join. This can also be configured in the administrative interface when Team Play is Enabled.
 
 ### max_team_size
 > Integer [0 < ]
 
-The maximum number of players which can join any one team. This can also be configured in the administrative interface.
+The maximum number of players which can join any one team. This can also be configured in the administrative interface when Team Play is Enabled.
 
 ### teams
 > Boolean
@@ -189,12 +189,12 @@ Enabling this feature will set the game and scoreboard up for team competitive p
 ### show_mvp
 > Boolean
 
-Enabling this feature will display the player MVP scoreboard.  Any player that has contributed points to the team will be displayed.  If this option is disabled, the MVP Scoreboard will be hidden.  This can also be configured in the administrative interface.
+Enabling this feature will display the player MVP scoreboard.  Any player that has contributed points to the team will be displayed.  If this option is disabled, the MVP Scoreboard will be hidden.  This can also be configured in the administrative interface when Team Play is Enabled.
 
 ### team_sharing
 > Boolean
 
-Enabling this feature will allow players to share code (pastebin) and files in-game.  Disabling this feature will remove these options from the Tools Menu. This can also be configured in the administrative interface.
+Enabling this feature will allow players to share code (pastebin) and files in-game.  Disabling this feature will remove these options from the Tools Menu. This can also be configured in the administrative interface when Team Play is Enabled.
 
 ### hints_taken
 > Boolean
@@ -219,7 +219,7 @@ Enabling this feature will set the game to use a money based scoring system.  If
 ### max_password_length
 > Integer [0 < ]
 
-The number of chars a user can have for their "bank password".  This can also be configured in the administrative interface.
+The number of chars a user can have for their "bank password".  This can also be configured in the administrative interface when Banking is Enabled.
 
 ### use_bots
 > Boolean
@@ -234,7 +234,7 @@ Botnet database path.  Default: "files/botnet.db"
 ### bot_reward
 > Integer [0 < ]
 
-Reward amount for each bot per interval.
+Reward amount for each bot per interval. This can also be configured in the administrative interface when Botnets are Enabled.
 
 ### bot_reward_interval
 > Integer [minutes]
@@ -249,17 +249,17 @@ Enable/disable use of the black market unlock features, this includes the Federa
 ### password_upgrade_cost
 > Integer [0 < ]
 
-This is the amount a player must pay to upgrade their bank password's hashing algorithm; each subsequent purchase is also increased by this amount.  This can also be configured in the administrative interface.
+This is the amount a player must pay to upgrade their bank password's hashing algorithm; each subsequent purchase is also increased by this amount.  This can also be configured in the administrative interface when Black Market is Enabled.
 
 ### bribe_cost
 > Integer
 
-This is the amount a player must pay to 'SWAT' another player's account.  Subsequent SWATs of the same player are also increased by this amount each time.  This can also be configured in the administrative interface.
+This is the amount a player must pay to 'SWAT' another player's account.  Subsequent SWATs of the same player are also increased by this amount each time.  This can also be configured in the administrative interface when Black Market is Enabled.
 
 ### starting_team_money
 > Integer
 
-The starting money for a new team when using banking.
+The starting money for a new team when using banking.  This can also be configured in the administrative interface when Banking is Enabled.
 
 ### whitelist_box_ips
 > Boolean
@@ -284,7 +284,7 @@ Enabling this feature will decrease the reward for a flag based on the number of
 ### flag_value_decrease
 > Integer [0-100]
 
-When dynamic_flag_value is True, decrease flag reward by this percent per capture.  This can also be configured in the administrative interface.
+When dynamic_flag_value is True, decrease flag reward by this percent per capture.  This can also be configured in the administrative interface when Dynamic Scoring is Enabled.
 
 ### penalize_flag_value
 > Boolean
@@ -294,17 +294,17 @@ Enabling this feature will apply a penalty for incorrect capture attempts.  The 
 ### flag_penalty_cost
 > Integer
 
-Penalize the score by this percent of the flag value for each incorrect attempt (applied after dynamic scoring if enabled). Maximum Penalty is determined as (stop - start) * cost.  This can also be configured in the administrative interface.
+Penalize the score by this percent of the flag value for each incorrect attempt (applied after dynamic scoring if enabled). Maximum Penalty is determined as (stop - start) * cost.  This can also be configured in the administrative interface when Incorrect Penalty (penalize_flag_value) is Enabled.
 
 ### flag_start_penalty
 > Integer
 
-When to start applying the penalty.  For example, you may want the first incorrect attempt to be free, but penalize subsequent attempts.  1 = deduct on & after 1st attempt 2 = deduct on & after 2nd attempt and so on ...  Maximum Penalty is determined as<br/>(stop - start) * cost.  This can also be configured in the administrative interface.
+When to start applying the penalty.  For example, you may want the first incorrect attempt to be free, but penalize subsequent attempts.  1 = deduct on & after 1st attempt 2 = deduct on & after 2nd attempt and so on ...  Maximum Penalty is determined as<br/>(stop - start) * cost.  This can also be configured in the administrative interface when Incorrect Penalty (penalize_flag_value) is Enabled.
 
 ### flag_stop_penalty
 > Integer
 
-When to stop applying the penalty.  For example, you may want to only penalize a certain total of the flags value and allow any further attempts to be free, thus allowing all flags to have some value.  4 = stop on & after 4th attempt 5 = stop on & after 5th attempt and so on ...  Maximum Penalty is determined as<br/>(stop - start) * cost.  This can also be configured in the administrative interface.
+When to stop applying the penalty.  For example, you may want to only penalize a certain total of the flags value and allow any further attempts to be free, thus allowing all flags to have some value.  4 = stop on & after 4th attempt 5 = stop on & after 5th attempt and so on ...  Maximum Penalty is determined as<br/>(stop - start) * cost.  This can also be configured in the administrative interface when Incorrect Penalty (penalize_flag_value) is Enabled.
 
 ### default_theme
 > String
@@ -324,7 +324,7 @@ This selection determines the method by which the scoreboard is primarily ranked
 ### max_pastebin_size
 > Integer [0-4096]
 
-This is the the limit of characters allowed for a pastebin post.  This can also be configured in the administrative interface.
+This is the the limit of characters allowed for a pastebin post.  This can also be configured in the administrative interface when Team Sharing is Enabled.
 
 ### history_snapshot_interval
 > Integer [minutes]
