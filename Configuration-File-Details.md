@@ -191,6 +191,11 @@ Enabling this feature will set the game and scoreboard up for team competitive p
 
 Enabling this feature will display the player MVP scoreboard.  Any player that has contributed points to the team will be displayed.  If this option is disabled, the MVP Scoreboard will be hidden.  This can also be configured in the administrative interface when Team Play is Enabled.
 
+### show_captured_flag
+> Boolean
+
+Enabling this feature will display a flag button on the question after the player successfully captures the flag so that they can see the token.  If this option is disabled, no flag button is displayed.
+
 ### team_sharing
 > Boolean
 
