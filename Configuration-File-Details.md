@@ -166,6 +166,11 @@ The image displayed on the welcome page.
 
 The tagline displayed on the welcome page.  Default "A Game of Hackers"
 
+### chat_url
+> String
+
+URL for the game's Slack/Discord/... chat messaging.  Adding a url to this string will create a menu icon for chat, which will open into a new browser tab."
+
 ### restrict_registration
 > Boolean
 
