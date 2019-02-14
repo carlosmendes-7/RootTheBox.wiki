@@ -14,7 +14,7 @@ If you are on any operating system other than Ubuntu/Debian, you will need to in
 Root the Box supports MySQL, SQLite, and Postgres. However, it is recommended that you use MySQL.
 
 ### MySQL
-1.  Login to mysql ```mysql -u root -p```
+1.  Login to mysql ```sudo mysql -u root -p```
 * Create a local user ```create user '<user>'@'localhost' identified by '<password>';```   Remember your \<user\> and \<password\>, we'll need these later.
 * Create the database ```create database rootthebox;```
 * Setup database permissions ```grant all on rootthebox.* to '<user>'@'localhost';```
