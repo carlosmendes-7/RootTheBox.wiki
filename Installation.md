@@ -72,6 +72,18 @@ $ ./pypy-2.4/bin/pip install tornado
 
 You may wish to use [Nginx](http://nginx.com/) in front of Root the Box; this can be useful for a variety of things. For example we can offload serving static content to Nginx, there is a sample Nginx config file distributed with Root the Box in the `setup/` directory. However, you may need to make modifications depending on your platform. If you do use Nginx it is important to firewall off Root The Box's listen port so that it can only talk to Nginx, and enable `x_headers` in your Root the Box configuration.
 
+## SSL/TLS/HTTPS _(optional)_
+1) Get cert - self-signed or issued
+
+    - CA-signed example: [Let's Encrypt](https://letsencrypt.org/) works great
+    - Self-signed example: `openssl req -x509 -newkey rsa:4096 -keyout key.pem -out cert.pem -days 365`
+
+2) Edit your configuration file Server section - [See Wiki](https://github.com/moloch--/RootTheBox/wiki/Configuration-File-Details)
+
+    - ssl = True
+    - certfile = "path/to/cert.pem"
+    - keyfile = "path/to/key.pem"
+
 ## Debugging
 
 If you run into problems and need to debug here are some useful commands to help, **be warned running the application in debug mode will disable certain security features**
