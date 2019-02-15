@@ -78,7 +78,7 @@ You may wish to use [Nginx](http://nginx.com/) in front of Root the Box; this ca
     - CA-signed example: [Let's Encrypt](https://letsencrypt.org/) works great
     - Self-signed example: `openssl req -x509 -newkey rsa:4096 -keyout key.pem -out cert.pem -days 365`
 
-2) Edit your configuration file Server section - [See Wiki](https://github.com/moloch--/RootTheBox/wiki/Configuration-File-Details)
+2) Edit your RTB configuration file [Server section](https://github.com/moloch--/RootTheBox/wiki/Configuration-File-Details#ssl)
 
     - ssl = True
     - certfile = "path/to/cert.pem"
