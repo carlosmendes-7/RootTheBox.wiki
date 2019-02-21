@@ -58,6 +58,18 @@ If everything seems to be working move on to the [game setup](https://github.com
 
 Some preformatted Avatar images have been assembled to make getting started a little easier: [Marvel User Pack](https://drive.google.com/open?id=100my3UEBXAFDHAAsl-5By5TPk6JrZ1LO}) and [Assorted Team Pack](https://drive.google.com/open?id=1aeAeAuNulJVd2w5ADhBlmP1WqdpzDpjz) ```(pw: rootthebox)```.  Extract the packs into the relevant user or team directories under ```files/avatars```.  Have an Avatar Pack we should distribute?  Let us know.
 
+## SSL/TLS/HTTPS _(optional)_
+1) Get cert - self-signed or issued
+
+    - CA-signed example: [Let's Encrypt](https://letsencrypt.org/) works great
+    - Self-signed example: `sudo openssl req -x509 -nodes -days 365 -newkey rsa:4096 -keyout domain.key -out domain.crt`
+
+2) Edit your RTB configuration file [Server section](https://github.com/moloch--/RootTheBox/wiki/Configuration-File-Details#ssl).
+
+    - ssl = True
+    - certfile = "path/to/domain.crt"
+    - keyfile = "path/to/domain.key"
+
 ## Pypy _(optional)_
 
 Root the Box runs well on the [Pypy](http://pypy.org/) v2.4 (Python 2.7.x) JIT Python implementation. You can find [instructions here](http://pypy.readthedocs.org/en/latest/build.html) for building the latest version of Pypy on your platform. There are also binary releases available [here](http://pypy.org/download.html). Please note the you will need to install the [dependancies](https://github.com/moloch--/RootTheBox/wiki/Dependancies) into Pypy's site-packages; this is easy to do if you install Pip into Pypy's directory, for example:
@@ -71,18 +83,6 @@ $ ./pypy-2.4/bin/pip install tornado
 ## Nginx _(optional)_
 
 You may wish to use [Nginx](http://nginx.com/) in front of Root the Box; this can be useful for a variety of things. For example we can offload serving static content to Nginx, there is a sample Nginx config file distributed with Root the Box in the `setup/` directory. However, you may need to make modifications depending on your platform. If you do use Nginx it is important to firewall off Root The Box's listen port so that it can only talk to Nginx, and enable `x_headers` in your Root the Box configuration.
-
-## SSL/TLS/HTTPS _(optional)_
-1) Get cert - self-signed or issued
-
-    - CA-signed example: [Let's Encrypt](https://letsencrypt.org/) works great
-    - Self-signed example: `openssl req -x509 -newkey rsa:4096 -keyout key.pem -out cert.pem -days 365`
-
-2) Edit your RTB configuration file [Server section](https://github.com/moloch--/RootTheBox/wiki/Configuration-File-Details#ssl)
-
-    - ssl = True
-    - certfile = "path/to/cert.pem"
-    - keyfile = "path/to/key.pem"
 
 ## Debugging
 
