@@ -10,7 +10,6 @@
 * [Nginx _(optional)_](#Nginx-optional)
 * [Debugging](#Debugging)
 
-# Installation
 ## Installing Git
 1. ```sudo apt-get install git```
 * Clone the Github repo, ```git clone git://github.com/moloch--/RootTheBox.git```
