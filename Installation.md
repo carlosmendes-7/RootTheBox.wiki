@@ -1,13 +1,13 @@
 # Table of Contents  
-* [Installing Git](#Installing) 
-* [Install Dependencies](#Install)
-* [Database Setup](#Database)
-* [Application Configuration](#Application)
-* [Game Setup](#Game)
-* [Avatar Packs _(optional)_](#Avatar)
-* [SSL/TLS/HTTPS _(optional)_](#SSL/TLS/HTTPS)
-* [Pypy _(optional)_](#Pypy)
-* [Nginx _(optional)_](#Nginx)
+* [Installing Git](#Installing-Git) 
+* [Install Dependencies](#Install-Dependencies)
+* [Database Setup](#Database-Setup)
+* [Application Configuration](#Application-Configuration)
+* [Game Setup](#Game-Setup)
+* [Avatar Packs _(optional)_](#Avatar-Packs-optional)
+* [SSL/TLS/HTTPS _(optional)_](#SSLTLSHTTPS-optional)
+* [Pypy _(optional)_](#Pypy-optional)
+* [Nginx _(optional)_](#Nginx-optional)
 * [Debugging](#Debugging)
 
 # Installation
