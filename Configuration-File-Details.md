@@ -176,6 +176,11 @@ URL for the game's Slack/Discord/... chat messaging.  Adding a url to this strin
 
 Require a registration tokens when creating an account, registration tokens are created in the administrative interface, and must be distributed manually to players. Enable this if you need to control the number of accounts players can create. This can also be configured in the administrative interface.
 
+### require_email
+> Boolean
+
+Require a email address when the player creates an account. Default is True - Disable this if you want to allow users to register without providing an email address.
+
 ### public_teams
 > Boolean
 
@@ -285,6 +290,11 @@ Enabling this feature will set the game to follow the storyline of Morris, an em
 > Boolean
 
 For non-competitive games, hide the scoreboard menu.
+
+### public_scoreboard
+> Boolean
+
+Default is True.  Enabling this allows the scoreboard, history, and teams to be visible to the public (non-authenticated users).  Disabling this value makes the scoreboard, history, and teams only visible to registered players.
 
 ### dynamic_flag_value
 > Boolean
