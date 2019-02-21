@@ -1,11 +1,22 @@
-# Ubuntu/Debian
+# Table of Contents  
+* [Installing Git](#Installing) 
+* [Install Dependencies](#Install)
+* [Database Setup](#Database)
+* [Application Configuration](#Application)
+* [Game Setup](#Game)
+* [Avatar Packs _(optional)_](#Avatar)
+* [SSL/TLS/HTTPS _(optional)_](#SSL/TLS/HTTPS)
+* [Pypy _(optional)_](#Pypy)
+* [Nginx _(optional)_](#Nginx)
+* [Debugging](#Debugging)
 
+# Installation
 ## Installing Git
 1. ```sudo apt-get install git```
 * Clone the Github repo, ```git clone git://github.com/moloch--/RootTheBox.git```
 * Switch into the repo directory, ```cd RootTheBox```
 
-## Install Dependancies 
+## Install Dependencies 
 1. Run the dependency installation script, ```sudo ./setup/depends.sh``` follow on screen prompts
 
 If you are on any operating system other than Ubuntu/Debian, you will need to install the [dependancies](https://github.com/moloch--/RootTheBox/wiki/Dependancies) manually, or at least until I get around to improving the setup script. 
@@ -42,7 +53,7 @@ This should create a file in ```./files/rootthebox.cfg``` with the default confi
 
 Edit any other applicable settings, please note that you can also modify some settings from the administrative web interface later. For an explanation of each settings please see the [configuration details](https://github.com/moloch--/RootTheBox/wiki/Configuration-File-Details) page.
 
-## Setup
+## Game Setup
 * Next we need to create and initialize the database tables, execute the following command (you only need to do this once): 
 
 ```./rootthebox.py --setup=prod```
