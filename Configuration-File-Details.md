@@ -166,6 +166,11 @@ The image displayed on the welcome page.
 
 The tagline displayed on the welcome page.  Default "A Game of Hackers"
 
+### org_footer
+> String / HTML
+
+This will be inserted in the page footer on the right side of the page.  Useful for adding an organization name / link.
+
 ### chat_url
 > String
 
@@ -286,15 +291,10 @@ Whitelist the IPs bots can connect from, enable this if you know all of the IPs 
 
 Enabling this feature will set the game to follow the storyline of Morris, an employer that sends 'secure communique' and assigns missions. Designed primarily for use with the Banking System.  Disabling this option will skip the storyline and give the player an instant capture message.  This can also be configured in the administrative interface.
 
-### hide_scoreboard
-> Boolean
+### scoreboard_visibility
+> String
 
-For non-competitive games, hide the scoreboard menu.
-
-### public_scoreboard
-> Boolean
-
-Default is True.  Enabling this allows the scoreboard, history, and teams to be visible to the public (non-authenticated users).  Disabling this value makes the scoreboard, history, and teams only visible to registered players.
+This selection determines the visibility of the scoreboard menu and pages.  It will take three strings "public", "players", or "admins". The scoreboard can be visible to all visitors (public), to authenticated users (players), or only to administrators (admins).
 
 ### dynamic_flag_value
 > Boolean
