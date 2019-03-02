@@ -1,5 +1,6 @@
 # Table of Contents  
 * [Installing Git](#Installing-Git) 
+  * [Updating RTB](#Updating-RTB)
 * [Install Dependencies](#Install-Dependencies)
 * [Database Setup](#Database-Setup)
 * [Application Configuration](#Application-Configuration)
@@ -12,8 +13,11 @@
 
 ## Installing Git
 1. ```sudo apt-get install git```
-* Clone the Github repo, ```git clone git://github.com/moloch--/RootTheBox.git```
-* Switch into the repo directory, ```cd RootTheBox```
+1. Clone the Github repo, ```git clone git://github.com/moloch--/RootTheBox.git```
+1. Switch into the repo directory, ```cd RootTheBox```
+
+#### Updating RTB
+* Pull the Github repo, ```cd RootTheBox``` then `git pull`
 
 ## Install Dependencies 
 1. Run the dependency installation script, ```sudo ./setup/depends.sh``` follow on screen prompts
@@ -24,16 +28,16 @@ If you are on any operating system other than Ubuntu/Debian, you will need to in
 Root the Box supports MySQL, SQLite, and Postgres. However, it is recommended that you use MySQL.
 
 ### MySQL
-1.  Login to mysql ```sudo mysql -u root -p```
-* Create a local user ```create user '<user>'@'localhost' identified by '<password>';```   Remember your \<user\> and \<password\>, we'll need these later.
-* Create the database ```create database rootthebox;```
-* Setup database permissions ```grant all on rootthebox.* to '<user>'@'localhost';```
-* Exit MySQL ```exit```
-* Clear your MySQL history ```echo "" > ~/.mysql_history```
+1. Login to mysql ```sudo mysql -u root -p```
+1. Create a local user ```create user '<user>'@'localhost' identified by '<password>';```   Remember your \<user\> and \<password\>, we'll need these later.
+1. Create the database ```create database rootthebox;```
+1. Setup database permissions ```grant all on rootthebox.* to '<user>'@'localhost';```
+1. Exit MySQL ```exit```
+1. Clear your MySQL history ```echo "" > ~/.mysql_history```
 
 ### Postgres
 1. You will need to install the Python Postgres driver, this _is not_ automatically installed by the setup scripts, you can easily install it using ```sudo pip install py-postgresql```
-* Updated your configuration file accordingly
+1. Updated your configuration file accordingly
 
 ### SQLite
 1. No setup required, just edit your .cfg file; find the __[Database]__ section and set __dialect__ to __sqlite__ a database file will be created based on the __sql_database__ setting.
