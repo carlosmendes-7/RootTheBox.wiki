@@ -31,6 +31,7 @@ Root the Box supports MySQL, SQLite, and Postgres. However, it is recommended th
 1. Login to mysql ```sudo mysql -u root -p```
 1. Create a local user ```create user '<user>'@'localhost' identified by '<password>';```   Remember your \<user\> and \<password\>, we'll need these later.
 1. Create the database ```create database rootthebox;```
+1. Set Character Set ```ALTER SCHEMA 'rootthebox'  DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;```
 1. Setup database permissions ```grant all on rootthebox.* to '<user>'@'localhost';```
 1. Exit MySQL ```exit```
 1. Clear your MySQL history ```echo "" > ~/.mysql_history```
