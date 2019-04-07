@@ -66,7 +66,7 @@ Edit any other applicable settings, please note that you can also modify some se
 * Run the application ```./rootthebox.py --start```  or if you want to use pypy ```pypy rootthebox.py --start``` 
 * Open a Web browser and go to _http://\<domain\>:\<port\>_ and you should be greeted with a splash screen.
 
-If everything seems to be working move on to the [game setup](https://github.com/moloch--/RootTheBox/wiki/Game-Setup-Tutorial). __NOTE:__ The admin web interface can only be accessed from whitelisted ip addresses, by default only `localhost` is whitelisted.  If you need to reset the admin password, you can do so via the recovery console `./rootthebox.py --recovery=True`
+If everything seems to be working move on to the [game setup](https://github.com/moloch--/RootTheBox/wiki/Game-Setup-Tutorial). __NOTE:__ The admin web interface can only be accessed from whitelisted ip addresses, by default only `localhost` is whitelisted.  If you need to reset the admin password, you can do so via the recovery console `./rootthebox.py --recovery`
 
 ## Avatar Packs _(optional)_
 
@@ -115,4 +115,4 @@ If you run into problems and need to debug here are some useful commands to help
 
 * Recovery Console:
 
-```./rootthebox.py --recovery=True```
+```rootthebox.py --recovery```
