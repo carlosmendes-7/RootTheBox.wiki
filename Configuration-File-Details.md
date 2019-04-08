@@ -179,7 +179,7 @@ This will be inserted in the page footer on the right side of the page.  Useful 
 ### chat_url
 > String
 
-URL for the game's Slack/Discord/... chat messaging.  Adding a url to this string will create a menu icon for chat, which will open into a new browser tab."
+URL for the game's Slack/Discord/... chat messaging.  Adding a url to this string will create a menu icon for chat, which will open into a new browser tab.
 
 ### restrict_registration
 > Boolean
