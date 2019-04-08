@@ -91,6 +91,11 @@ The directory to store source code market files. Default "./files/source_code_ma
 
 The directory to store applications, docs, and other materials for the game.  Default "./files/game_materials"
 
+### use_box_materials_dir
+> Boolean
+
+When use_box_materials_dir is enabled, a Game Materials folder named to match the Box will be automatically linked on the Box.
+
 # [Cache]
 ### memcached_host
 > String
