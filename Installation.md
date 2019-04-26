@@ -18,6 +18,7 @@
 
 #### Updating RTB
 * Pull the Github repo, ```cd RootTheBox``` then `git pull`
+* Alternatively: `rootthebox.py --update` (calls `git pull`)
 
 ## Install Dependencies 
 1. Run the dependency installation script, ```sudo ./setup/depends.sh``` follow on screen prompts
