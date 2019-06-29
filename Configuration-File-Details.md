@@ -155,6 +155,22 @@ The database user's password, leave blank or set to __RUNTIME__ if you want to p
 
 Set this to __True__ to log SQL queries made by the ORM, these queries may contain sensitive information!  Enable only when you need to debug problems. _Very verbose_ when enabled.
 
+# [Chat]
+### chat_url
+> String
+
+URL for the game's Slack/Discord/RocketChat/... chat messaging.  Adding a url to this string will create a menu icon for chat, which will open into a new browser tab.
+
+### rocketchat_admin
+> String
+
+Admin account for the game's RocketChat server.  This allows integration with the [RocketChat](https://rocket.chat/) API to automatically create user accounts, private team channels, and allow messages to be sent to the chat through RTB
+
+### rocketchat_password
+> String
+
+Admin account password for the game's RocketChat server.  This allows integration with the [RocketChat](https://rocket.chat/) API to automatically create user accounts, private team channels, and allow messages to be sent to the chat through RTB
+
 # [Game]
 ### game_name
 > String
@@ -175,11 +191,6 @@ The tagline displayed on the welcome page.  Default "A Game of Hackers"
 > String / HTML
 
 This will be inserted in the page footer on the right side of the page.  Useful for adding an organization name / link.
-
-### chat_url
-> String
-
-URL for the game's Slack/Discord/... chat messaging.  Adding a url to this string will create a menu icon for chat, which will open into a new browser tab.
 
 ### restrict_registration
 > Boolean
@@ -210,6 +221,11 @@ Enabling this feature will set the game and scoreboard up for team competitive p
 > Boolean
 
 Enabling this feature will display the player MVP scoreboard.  Any player that has contributed points to the team will be displayed.  If this option is disabled, the MVP Scoreboard will be hidden.  This can also be configured in the administrative interface when Team Play is Enabled.
+
+### mvp_max
+> Integer
+
+Sets the max number of players to display in the MVP Scoreboard when Teams are in use.  Default is to display the top 10 players in the MVP list.
 
 ### show_captured_flag
 > Boolean
