@@ -3,6 +3,9 @@
 * [Installation Tutorial](https://github.com/moloch--/RootTheBox/wiki/Installation)
 * [Game Setup](https://github.com/moloch--/RootTheBox/wiki/Game-Setup-Tutorial)
 * [Configuration File Details](https://github.com/moloch--/RootTheBox/wiki/Configuration-File-Details)
+
+### Sucky CTFs suck
+* [The Many Maxims of Maximally Effective CTFs](http://captf.com/maxims.html)
 * [Suggestions for running a CTF](https://github.com/pwning/docs/blob/master/suggestions-for-running-a-ctf.markdown)
 
 ### Additional Info
