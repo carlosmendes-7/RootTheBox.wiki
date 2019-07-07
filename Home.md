@@ -3,7 +3,7 @@
 * [Installation Tutorial](https://github.com/moloch--/RootTheBox/wiki/Installation)
 * [Game Setup](https://github.com/moloch--/RootTheBox/wiki/Game-Setup-Tutorial)
 * [Configuration File Details](https://github.com/moloch--/RootTheBox/wiki/Configuration-File-Details)
-* [Creating CTF Content](https://github.com/moloch--/RootTheBox/wiki/Creating-CTF-Content)
+* [Suggestions for running a CTF](https://github.com/pwning/docs/blob/master/suggestions-for-running-a-ctf.markdown)
 
 ### Additional Info
 * [Secure Contact Information](https://keybase.io/moloch)
