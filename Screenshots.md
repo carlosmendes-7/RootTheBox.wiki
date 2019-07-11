@@ -2,4 +2,4 @@
 ![Statistics](https://user-images.githubusercontent.com/161904/61055531-b1e27480-a3bf-11e9-8024-2c528661693c.png?raw=true)
 ![Story Mode](https://user-images.githubusercontent.com/161904/60768721-7a10bf80-a095-11e9-8f20-b835cc9fd066.png?raw=true)
 ![Missions](https://user-images.githubusercontent.com/161904/60769129-26ed3b80-a09a-11e9-98ef-92e50d65b017.png?raw=true)
-![Challenges](https://user-images.githubusercontent.com/61904/61062206-c3ca1480-a3cb-11e9-9d2d-91ddd87fb33c.png?raw=true)
+![Challenges](https://user-images.githubusercontent.com/161904/61062206-c3ca1480-a3cb-11e9-9d2d-91ddd87fb33c.png?raw=true)
