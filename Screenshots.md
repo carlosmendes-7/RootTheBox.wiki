@@ -1,5 +1,5 @@
-![Admin Home](https://user-images.githubusercontent.com/161904/60768715-4fbf0200-a095-11e9-9989-b71993adca4b.png?raw=true)
-![Statistics](https://user-images.githubusercontent.com/161904/60768716-551c4c80-a095-11e9-95ad-556bec8b3e98.png?raw=true)
+![Admin Home](https://user-images.githubusercontent.com/161904/61055507-a68f4900-a3bf-11e9-9f69-5de7584239a7.png?raw=true)
+![Statistics](https://user-images.githubusercontent.com/161904/61055531-b1e27480-a3bf-11e9-8024-2c528661693c.png?raw=true)
 ![Story Mode](https://user-images.githubusercontent.com/161904/60768721-7a10bf80-a095-11e9-8f20-b835cc9fd066.png?raw=true)
 ![Missions](https://user-images.githubusercontent.com/161904/60769129-26ed3b80-a09a-11e9-98ef-92e50d65b017.png?raw=true)
 ![Challenges](https://user-images.githubusercontent.com/161904/60769132-29e82c00-a09a-11e9-8c39-a3dc688d782d.png?raw=true)
