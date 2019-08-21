@@ -86,15 +86,25 @@ The directory to store flag attachment files. Default "./files/flag_attachments"
 
 The directory to store source code market files. Default "./files/source_code_market"
 
+### use_box_materials_dir
+> Boolean
+
+When use_box_materials_dir is enabled, a Game Materials folder named to match the Box will be automatically linked on the Box.
+
 ### game_materials_dir
 > String
 
 The directory to store applications, docs, and other materials for the game.  Default "./files/game_materials"
 
-### use_box_materials_dir
+### force_download_game_materials
 > Boolean
 
-When use_box_materials_dir is enabled, a Game Materials folder named to match the Box will be automatically linked on the Box.
+Force the browser to download game materials with known mime types (instead of just viewing them).  Default is True.
+
+### force_locale
+> String
+
+Force the application to use this locale instead of the browser's locale (e.g. "es_LA").  Language files are in the ./locale directory.  Default local is "en_US".
 
 # [Cache]
 ### memcached_host
