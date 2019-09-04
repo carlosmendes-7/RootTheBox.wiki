@@ -3,6 +3,7 @@
   * [Updating RTB](#Updating-RTB)
 * [Install Dependencies](#Install-Dependencies)
 * [Database Setup](#Database-Setup)
+* [Autostart at boot _(optional)_](#Autostart-optional)
 * [Application Configuration](#Application-Configuration)
 * [Game Setup](#Game-Setup)
 * [Avatar Packs _(optional)_](#Avatar-Packs-optional)
@@ -42,6 +43,18 @@ Root the Box supports MySQL, SQLite, and Postgres. However, it is recommended th
 
 ### SQLite
 1. No setup required, just edit your .cfg file; find the __[Database]__ section and set __sql_dialect__ to __sqlite__ a database file will be created based on the __sql_database__ setting.
+
+## Autostart _(optional)_
+
+On servers using SystemD, you can setup a service to start RTB at boot time. For this you can find an example service in `setup/rtb.service` that you can copy to `/etc/systemd/system`. To install and enable it, do the following :
+
+```
+cp setup/rtb.service /etc/systemd/system/
+systemctl daemon-reload
+systemctl enable rtb
+```
+
+Then, to start it, `systemctl start rtb` and check its status with `systemctl status rtb`. To examine the logs, `journalctl -u rtb -f`.
 
 ## Application Configuration
 * First create a default configuration file by executing the following command:
