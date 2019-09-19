@@ -5,7 +5,7 @@
 We have found that providing a bit of narrative around Root the Box oftentimes helps players stay engaged. Think about adding a bit to your next CTF, as you're setting everything up it's an important aspect to keep in mind.
 
 ## Corporations (Groups)
-A corporation is a group or set of boxes. As an example, a corporation could have a set of flags from a web server box and a database server box. It is recommended that the administrators organize their challenges with this in mind (e.g. re-using passwords between boxes within the same corporation). Corporations allow for challenges to group entire networks of machines instead of just one box.  If you don't want to utilize Corporation groups, you can create a single Corporation with an empty name - RTB will then hide this layer.
+A corporation, which is optional, is a group or set of boxes. As an example, a corporation could have a set of flags from a web server box and a database server box. It is recommended that the administrators organize their challenges with this in mind (e.g. re-using passwords between boxes within the same corporation). Corporations allow for challenges to group entire networks of machines instead of just one box.  If you don't want to utilize Corporation groups, you can create a single Corporation with an empty name - RTB will then hide this layer.
 
 *You will want to create corporations first*, see [creating corporations](https://github.com/moloch--/RootTheBox/wiki/How-to-Create-a-Corporation) for details.
 
