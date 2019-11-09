@@ -126,7 +126,7 @@ Enable/disable the use of ReCAPTCHA for updating user bank account passwords.
 ### recaptcha_api_key
 > String
 
-Recaptcha private key; get one at [http://recaptcha.com](http://recaptcha.com).
+Recaptcha v2 key; get one at [https://www.google.com/recaptcha/](https://www.google.com/recaptcha/).
 
 # [Database]
 ### sql_dialect
