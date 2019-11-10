@@ -10,7 +10,9 @@ A corporation, which is optional, is a group or set of boxes. As an example, a c
 *You will want to create corporations first*, see [creating corporations](https://github.com/moloch--/RootTheBox/wiki/How-to-Create-a-Corporation) for details.
 
 ## Boxes (Sections)
-A box is a collection of flags representing some type of information the team is tasked with obtaining (see [flags](https://github.com/moloch--/RootTheBox/wiki/Game-Setup-Tutorial#flags) for details). Each box belongs to a corporation and represents a host that teams can attack.  Alternatively, each box could represent questions about certain digital evidence relative to a category, such as Memory Analysis of a provided image.
+A box is a collection of flags representing some type of information the team is tasked with obtaining (see [flags](https://github.com/moloch--/RootTheBox/wiki/Game-Setup-Tutorial#flags) for details). Each box belongs to a corporation and represents a host that teams can attack.  Alternatively, each box could represent questions about certain digital evidence relative to a category, such as Memory Analysis of a provided image.  
+
+The box flag submission type can be setup as `Classic` or `Single Box`.  In classic mode, each flag has a submit.  The player will choose the flag they intend to capture.  In single box, there is one submission box, which compares the attempt against all flags in the box.
 
 See [creating boxes](https://github.com/moloch--/RootTheBox/wiki/How-to-Create-a-Box) for details on creating new boxes.
 
