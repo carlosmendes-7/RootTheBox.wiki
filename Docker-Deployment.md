@@ -9,5 +9,5 @@ This assumes you have Git, [Docker](https://docs.docker.com/) and [docker-compos
 
 ### Run RootTheBox
 ```
-docker-compose -f docker-compose.dev.yml up
+docker-compose up
 ```
