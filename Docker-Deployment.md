@@ -12,4 +12,6 @@ _Note: If running Windows, you may need to share your drive for the Linux contai
 ```
 docker-compose up
 ```
+Site: `http://localhost:8888`
+
 Login: `admin` Password: `rootthebox`
