@@ -8,6 +8,8 @@ This assumes you have Git, [Docker](https://docs.docker.com/) and [docker-compos
 1. Switch into the repo directory, ```cd RootTheBox```
 
 ### Run RootTheBox
+_Note: If running Windows, you may need to share your drive for the Linux container under [docker application settings](https://docs.docker.com/docker-for-windows/#shared-drives)._
 ```
 docker-compose up
 ```
+Login: `admin` Password: `rootthebox`
