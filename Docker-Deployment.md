@@ -17,4 +17,4 @@ Site: `http://localhost:8888`
 Login: `admin` Password: `rootthebox`
 
 ### Debug
-Adding `"--debug"` as an ENTRYPOINT argument in the `Dockerfile` will enable debugging / stack trace in the console.
+Adding `"--debug"` as an `ENTRYPOINT` argument in the `Dockerfile` will enable debugging / stack trace in the console.
