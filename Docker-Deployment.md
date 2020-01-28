@@ -5,7 +5,24 @@ This assumes you have Git, [Docker](https://docs.docker.com/) and [docker-compos
 
 #### Clone RootTheBox
 1. Clone the Github repo, ```git clone git://github.com/moloch--/RootTheBox.git```
+2. Switch into the repo directory, ```cd RootTheBox```
+
+### Update the container (if needed)
+To check your version - 
 1. Switch into the repo directory, ```cd RootTheBox```
+2. `git log -1 --oneline`
+
+Check your version against the latest located at https://github.com/moloch--/RootTheBox/tree/master \
+Look for the line that says "Latest commit <some number>"
+
+Update your container
+1. Switch into the repo directory, ```cd RootTheBox```
+2. `git stash`
+3. `git checkout -- Dockerfile`
+4. `git reset --hard`
+5. `git pull`
+6. `docker-compose build`
+
 
 ### Run RootTheBox
 _Note: If running Windows, you may need to share your drive for the Linux container under [docker application settings](https://docs.docker.com/docker-for-windows/#shared-drives)._
