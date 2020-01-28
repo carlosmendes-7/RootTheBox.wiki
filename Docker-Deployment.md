@@ -13,7 +13,7 @@ To check your version -
 2. `git log -1 --oneline`
 
 Check your version against the latest located at https://github.com/moloch--/RootTheBox/tree/master \
-Look for the line that says "Latest commit <some number>"
+Look for the line that says "Latest commit "number" "
 
 Update your container
 1. Switch into the repo directory, ```cd RootTheBox```
