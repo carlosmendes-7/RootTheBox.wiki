@@ -17,11 +17,9 @@ Look for the line that says "Latest commit "number" "
 
 Update your container
 1. Switch into the repo directory, ```cd RootTheBox```
-2. `git stash`
-3. `git checkout -- Dockerfile`
-4. `git reset --hard`
-5. `git pull`
-6. `docker-compose build`
+2. `git stash` (stashes any local changes)
+3. `git pull`
+4. `docker-compose build`
 
 
 ### Run RootTheBox
