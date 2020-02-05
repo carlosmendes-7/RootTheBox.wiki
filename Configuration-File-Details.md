@@ -202,6 +202,11 @@ The tagline displayed on the welcome page.  Default "A Game of Hackers"
 
 This will be inserted in the page footer on the right side of the page.  Useful for adding an organization name / link.
 
+### privacy_policy_link
+> False / String [URL]
+
+If set to a string, players will be asked to accept the privacy policy (the URL points to) upon registration and a link to the privacy policy will be inserted into the footer.
+
 ### restrict_registration
 > Boolean
 
