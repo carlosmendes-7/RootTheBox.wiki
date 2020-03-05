@@ -109,7 +109,7 @@ Force the application to use this locale instead of the browser's locale (e.g. "
 ### tool_links
 > List of Dict
 
-Adds links to the `Tools and Upgrades` menu.  This should be structured as a List of Dictionaries.  "name" and "url" are required items in the dictionary, target is optional and will default to "_blank" (open a new tab).  Default: `[{"name": "CyberChef", "url": "/cyberchef/", "target": "_blank"}]`  Example: `[{"name": "Cheat Sheets", "url": "https://pen-testing.sans.org/resources/downloads"}, {"name": "Best Video", "url": "https://www.youtube.com/watch?v=oHg5SJYRHA0", "target": "_self"}]`
+Adds links to the `Tools and Upgrades` menu.  This should be structured as a List of Dictionaries.  "name" and "url" are required items in the dictionary, target is optional and will default to "_blank".  Default: `[{"name": "CyberChef", "url": "/cyberchef/", "target": "_blank"}]`  Example: `[{"name": "Cheat Sheets", "url": "https://pen-testing.sans.org/resources/downloads"}, {"name": "Best Video", "url": "https://www.youtube.com/watch?v=oHg5SJYRHA0", "target": "_self"}]`
 
 # [Cache]
 ### memcached_host
