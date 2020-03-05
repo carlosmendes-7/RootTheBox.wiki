@@ -112,15 +112,16 @@ Force the application to use this locale instead of the browser's locale (e.g. "
 Adds links to the `Tools and Upgrades` menu.  This should be structured as a List of Dictionaries.  "name" and "url" are required items in the dictionary, target is optional and will default to "_blank".  Default: `[{"name": "CyberChef", "url": "/cyberchef/", "target": "_blank"}]`  Example: `[{"name": "Cheat Sheets", "url": "https://pen-testing.sans.org/resources/downloads"}, {"name": "Best Video", "url": "https://www.youtube.com/watch?v=oHg5SJYRHA0", "target": "_self"}]`
 
 # [Cache]
-### memcached_host
+### memcached
 > String
 
-The memcached host
+The memcached hosts comma separated if multiple.  Define port in hostname:port format.
 
-### memcached_port
-> Integer [1 - 65535]
+### memcached_user
+Used for SASL authentication
 
-The memcached listen port
+### memcached_password
+Used for SASL authentication
 
 # [Recaptcha]
 ### use_recaptcha
