@@ -115,7 +115,7 @@ Adds links to the `Tools and Upgrades` menu.  This should be structured as a Lis
 ### memcached
 > String
 
-The memcached hosts comma separated if multiple.  Define port in hostname:port format.
+The memcached host (comma separated if multiple hosts).  Define non-standard port in `hostname:port` format.
 
 ### memcached_user
 Used for SASL authentication
