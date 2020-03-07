@@ -268,6 +268,11 @@ Enabling this feature will display the number of hints taken on the scoreboard b
 
 Enabling this feature will send flag and level unlock notifications to all players in the game.  Disabling this option will limit those notifications to team members.  This can also be configured in the administrative interface.
 
+### group_by_corp
+> Boolean
+
+Enabling this feature will group the Missions by the Corporation and then Levels.  Default is False, which is to group the Missions by the Level and include the Corporation in the Box title.
+
 ### min_user_password_length
 > Integer
 
