@@ -348,10 +348,20 @@ This selection determines the visibility of the scoreboard menu and pages.  It w
 
 Enabling this feature will decrease the reward for a flag based on the number of captures.  If this option is disabled, the flag value remains consistent as other players capture it.  This can also be configured in the administrative interface.
 
+### dynamic_flag_type
+> String
+
+Options: `decay_future` or `decay_all`.  This selection determines the method by which dynamic scoring is applied.  `decay_future` will decrease the flag value for future captures - this method rewards speed of capture.  Each capture decreases the value for the next capture.  `decay_all` will decrease the flag value for past and future team captures - this method rewards difficulty.  The more a flag is captured, the less it is worth, with that value applying to all players that have captured the flag.  This can also be configured in the administrative interface when Dynamic Scoring is Enabled.
+
 ### flag_value_decrease
 > Integer [0-100]
 
 When dynamic_flag_value is True, decrease flag reward by this percent per capture.  This can also be configured in the administrative interface when Dynamic Scoring is Enabled.
+
+### flag_value_minimum
+> Integer
+
+When dynamic_flag_value is True, this value indicates the minimum value a flag is worth.  This can also be configured in the administrative interface when Dynamic Scoring is Enabled.
 
 ### penalize_flag_value
 > Boolean
