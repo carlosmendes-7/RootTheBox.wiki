@@ -21,10 +21,10 @@
 * Pull the Github repo, ```cd RootTheBox``` then `git pull`
 * Alternatively: `rootthebox.py --update` (calls `git pull`)
 
-## Install Dependencies 
+## Install Dependencies
 1. Run the dependency installation script, ```sudo ./setup/depends.sh``` follow on screen prompts
 
-If you are on any operating system other than Ubuntu/Debian, you will need to install the [dependancies](https://github.com/moloch--/RootTheBox/wiki/Dependancies) manually, or at least until I get around to improving the setup script. 
+If you are on any operating system other than Ubuntu/Debian, you will need to install the [dependencies](https://github.com/moloch--/RootTheBox/wiki/Dependencies) manually, or at least until I get around to improving the setup script. 
 
 ## Database Setup
 Root the Box supports MySQL, SQLite, and Postgres. However, it is recommended that you use MySQL.
@@ -100,7 +100,7 @@ Some preformatted Avatar images have been assembled to make getting started a li
 
 ## Pypy _(optional)_
 
-Root the Box runs well on the [Pypy](http://pypy.org/) v2.4 (Python 2.7.x) JIT Python implementation. You can find [instructions here](http://pypy.readthedocs.org/en/latest/build.html) for building the latest version of Pypy on your platform. There are also binary releases available [here](http://pypy.org/download.html). Please note the you will need to install the [dependancies](https://github.com/moloch--/RootTheBox/wiki/Dependancies) into Pypy's site-packages; this is easy to do if you install Pip into Pypy's directory, for example:
+Root the Box runs well on the [Pypy](http://pypy.org/) v2.4 (Python 2.7.x) JIT Python implementation. You can find [instructions here](http://pypy.readthedocs.org/en/latest/build.html) for building the latest version of Pypy on your platform. There are also binary releases available [here](http://pypy.org/download.html). Please note the you will need to install the [dependencies](https://github.com/moloch--/RootTheBox/wiki/Dependencies) into Pypy's site-packages; this is easy to do if you install Pip into Pypy's directory, for example:
 
 ```
 $ curl -O https://raw.githubusercontent.com/pypa/pip/master/contrib/get-pip.py
