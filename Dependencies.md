@@ -1,4 +1,4 @@
-# Dependancies
+# Dependencies
 
 * MySQL, SQLite, or Postgres (depending on your configuration)
 * Memcached / libmemcached
