@@ -21,3 +21,180 @@ $ heroku container:release web
 Log Check
 
 `$ heroku logs --tail`
+
+# AZURE KUBERNETES SERVICE (AKS)
+**Tested and verified by Jaa9 on AKS v.1.6.19**
+
+Deployment has been tested using [Azure DevOPS](https://dev.azure.com) for Git repository and Pipeline deployment.
+1. Setup:
+    1. Azure Kubernetes Service Cluster with Advanced Networking
+    2. Azure DevOPS with service connection to AKS
+    3. Azure Container Registry
+
+The following tasks have been done to make RootTheBox runnable on AKS and have persistency on the database.
+
+2. Change Dockerfile to the following. We are building the docker image where files are temporarily stored in /tmp/rtb so we can copy them to /opt/rtb after container is running in AKS and we have access to persistent storage (Azure Disk or Azure Storage Account).
+```
+FROM python:3
+
+RUN mkdir /tmp/rtb
+ADD . /tmp/rtb
+
+RUN apt-get update
+RUN apt-get install build-essential zlib1g-dev -y
+RUN apt-get install python3-pycurl sqlite3 libsqlite3-dev -y
+
+ADD ./setup/requirements.txt ./
+RUN pip install --no-cache-dir -r requirements.txt --upgrade
+
+COPY ./start.sh .
+
+RUN chmod +x start.sh
+
+CMD ["./start.sh"]
+```
+
+3. Create a shell script to execute the copy job and start rootthebox after container startup (place this in the root folder):
+```
+#!/bin/sh
+cp -r /tmp/rtb/ /opt/
+
+chmod +x /opt/rtb/rootthebox.py
+
+python3 /opt/rtb/rootthebox.py --setup=docker --sql_dialect=sqlite
+
+tail -f /dev/null
+```
+4. RootTheBox requires memcached to have session persistence, so we need to create two containers in AKS for the solution to work. Create a Kubernetes YAML deployment file with 5 sections:
+
+5. Create a namespace for all resources
+```
+kind: Namespace
+apiVersion: v1
+metadata:
+  name: rootthebox
+  labels:
+    name: rootthebox
+```
+6. Create a service to expose rootthebox to Internet
+```
+apiVersion: v1
+kind: Service
+metadata:
+  name: rootthebox
+  namespace: rootthebox
+  labels:
+    app: rootthebox
+spec:
+  type: LoadBalancer
+  externalTrafficPolicy: "Local"
+  ports:
+  - port: 80
+    targetPort: 8888
+  selector:
+    app: rootthebox
+    tier: frontend
+```
+7. Create a service to expose memcached in the Kuberneets Cluster. After Deployment we need to find the `ClusterIP` for the service: `kubectl describe service memcached`
+```
+apiVersion: v1
+kind: Service
+metadata:
+  name: memcached
+spec:
+  type: ClusterIP
+  selector:
+    app: rootthebox
+    tier: app-tier
+  ports:
+    - name: memcached-udp
+      protocol: UDP
+      port: 11211
+    - name: memcached-tcp
+      protocol: TCP
+      port: 11211
+```
+8. Create a persistent volume claim for database persistency
+```
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: sqllite-pv-claim
+  labels:
+    app: rootthebox
+spec:
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 5Gi
+```
+9. Create rootthebox deployment. `Replace MEMCACHED_SERVERS Value X.X.X.X with the memcached ClusterIP. Also replace container image to wherever your are pulling your container image`
+```   
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: rootthebox
+  namespace: rootthebox
+spec:  
+  replicas: 1
+  selector:
+      matchLabels:
+        app: rootthebox
+        tier: frontend
+  template:
+    metadata:
+      labels:
+        app: rootthebox
+        tier: frontend
+    spec:
+      nodeSelector:
+        "beta.kubernetes.io/os": linux
+      containers:
+      - name: rootthebox
+        image: changethistoyourimagelocation
+        env:
+        - name: MEMCACHED_SERVERS
+          value: "X.X.X.X"
+        ports:
+        - containerPort: 8888
+          name: rootthebox
+        imagePullPolicy: Always
+        volumeMounts:
+        - name: sqllite-persistent-storage
+          mountPath: /opt/rtb
+      volumes:
+      - name: sqllite-persistent-storage
+        persistentVolumeClaim:
+          claimName: sqllite-pv-claim
+```  
+10. Create memcached deployment.
+```
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: memcached
+  namespace: rootthebox
+spec:  
+  replicas: 1
+  selector:
+      matchLabels:
+        app: rootthebox
+        tier: app-tier
+  template:
+    metadata:
+      labels:
+        app: rootthebox
+        tier: app-tier
+    spec:
+      nodeSelector:
+        "beta.kubernetes.io/os": linux
+      containers:
+      - name: memcached
+        image: bitnami/memcached:latest
+        ports:
+        - containerPort: 11211
+          name: memcached
+        imagePullPolicy: Always
+```
+11. We have used Azure DevOPS to build and pushed RootTheBox Docker Image to an Azure Container Registry for AKS to pull from. Be aware that for this to work you need to change .gitignore and remove `#Alembic section and alembic.ini` from this ignore, or the deployment of the container will not work.
