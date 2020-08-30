@@ -1,3 +1,7 @@
+# Table of Contents  
+* [Heroku](#Heroku) 
+* [Azure Kubernetes Service (AKS)](#azure-kubernetes-service-aks)
+
 # Heroku
 **Work-In-Progress!  Ephemeral Filesystem Issue**
 
@@ -22,7 +26,7 @@ Log Check
 
 `$ heroku logs --tail`
 
-# AZURE KUBERNETES SERVICE (AKS)
+# Azure Kubernetes Service (AKS)
 **Tested and verified by Jaa9 on AKS v.1.6.19**
 
 Deployment has been tested using [Azure DevOPS](https://dev.azure.com) for Git repository and Pipeline deployment.
