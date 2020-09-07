@@ -59,7 +59,7 @@ Comma separated list of IPs that can access the administrative web interface, fo
 ### mail_host
 > String
 
-The mail server host.  Used for sending password reset emails.  Consider also setting `require_email=True`, otherwise they may not set an email address. 
+The mail server host.  Used for sending password reset emails.  Consider also setting [require_email=True](https://github.com/moloch--/RootTheBox/wiki/Configuration-File-Details#require_email), otherwise the player may not set an email address. 
 
 ### mail_port
 > Integer [1 - 65535]
