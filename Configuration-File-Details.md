@@ -55,6 +55,32 @@ __NOTE:__ This can affect the admin IP address security restrictions; if you ena
 
 Comma separated list of IPs that can access the administrative web interface, for example: ```admin_ips = ['127.0.0.1', '192.168.0.25', '10.34.0.2']```. By default only `127.0.0.1` is allowed to access the admin interface.  Use empty list to allow all ip addresses.
 
+# [Mail]
+### mail_host
+> String
+
+The mail server host.  Used for sending password reset emails.  Consider also setting `require_email=True`, otherwise they may not set an email address. 
+
+### mail_port
+> Integer [1 - 65535]
+
+The mail server port, default is 587.
+
+### mail_username
+> String
+
+The username / email account for the mail server.
+
+### mail_password
+> String
+
+The password for the email account.
+
+### mail_sender
+> String
+
+The sender address for the email, the `FROM` address.  Sometimes this will be overwritten with the account email by the provider.
+
 # [Application]
 ### debug
 > Boolean
