@@ -35,3 +35,5 @@ upstream rtb_server {
 ```
 
 5. Restart NGINX server
+
+Note : In `nginx.conf` `include  /usr/local/etc/nginx/mime.types;` File location would be different. Please check your mime type file location.
