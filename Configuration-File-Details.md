@@ -433,3 +433,20 @@ This is the the limit of characters allowed for a pastebin post.  This can also 
 > Integer [minutes]
 
 Take game snapshots for history graphs every so many minutes, this data is used to generate the history graphs on the scoreboard.
+
+# [Autosetup]
+
+### add_admin
+> List
+
+Add administrator users, multiples supported ('<handle> <email> <password>')  `--add_admin="handle handle@contoso.com passwordpassword123"` Generates admins from a comma-delimited list of strings, formatted as seen in the example here.
+
+### generate_team
+> List
+
+Generate teams by name ('My team','Another team') `--generate_team="My Team", "Their Team", "Another Team"` Generates teams from a comma-delimited list of names
+
+### generate_teams
+> Integer
+
+Number of teams to generate (team 1, team 2, etc)  `--generate_teams=N` Generates N numbered teams. e.g. "Team 1", "Team 2" ...
