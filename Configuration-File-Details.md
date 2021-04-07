@@ -55,6 +55,11 @@ __NOTE:__ This can affect the admin IP address security restrictions; if you ena
 
 Comma separated list of IPs that can access the administrative web interface, for example: ```admin_ips = ['127.0.0.1', '192.168.0.25', '10.34.0.2']```. By default only `127.0.0.1` is allowed to access the admin interface.  Use empty list to allow all ip addresses.
 
+### webhook_url
+> String
+
+url to receive webhook callbacks when certain game actions occur, such as flag capture.  See [Webhooks](https://github.com/moloch--/RootTheBox/wiki/Webhooks)
+
 # [Mail]
 ### mail_host
 > String
