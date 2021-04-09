@@ -1,6 +1,7 @@
 # Table of Contents  
 * [Heroku](#Heroku) 
 * [Azure Kubernetes Service (AKS)](#azure-kubernetes-service-aks)
+* [Azure AD](#azure-ad)
 
 # Heroku
 **Work-In-Progress!  Ephemeral Filesystem Issue**
@@ -202,3 +203,31 @@ spec:
         imagePullPolicy: Always
 ```
 11. We have used Azure DevOPS to build and pushed RootTheBox Docker Image to an Azure Container Registry for AKS to pull from. Be aware that for this to work you need to change .gitignore and remove `#Alembic section and alembic.ini` from this ignore, or the deployment of the container will not work.
+
+
+# Azure AD
+Use [Azure Active Directory (Azure AD)][aad] instead of the username/password stored in the database.
+
+There is a new option `auth` that can be set to `db` (the default) or `azuread`.
+
+It uses the [Microsoft Authentication Library (MSAL)][msal] to handle the redirect using the [OpenID Connect (OIDC) authorisation code flow][codeflow].
+
+Entries are still added to the user table using object identifier from Azure AD to match to the `uuid` field in the database.
+
+Admin permission is now governed by an [AppRole][approle] in Azure AD. Admins can then be managed centrally. The admin permission is updated in the database on log in to ensure consistency with rest of the application.
+
+To configure the application for Azure AD authentication the following options need to be set:
+  * `auth` = `azuread`
+  * `client_id` = the client id/app id of the application registration in Azure AD
+  * `tenant_id` = the identifier for the Azure AD tenant (a GUID)
+  * `client_secret` = the secret key in Azure AD used to authenticate the application with Azure AD.
+  * `redirect_url` = the fully qualified URL that Azure AD will redirect to after the user signs in.
+
+Note, the `redirect_url` default to http://localhost:8888/oidc. The /oidc path is handled by the new `CodeFlowHandler` in `PublicHandlers.py`.
+
+Registration is disables in `azuread` mode, and a new 'Join Team' page allows a new user to join an existing team.
+
+[aad]: https://azure.microsoft.com/services/active-directory/ "Azure Active Directory"
+[msal]: https://github.com/AzureAD/microsoft-authentication-library-for-python "Microsoft Authentication Library (MSAL) for Python"
+[approle]: https://go.microsoft.com/fwlink/?linkid=2138582 "Assign users and groups to roles"
+[codeflow]: https://docs.microsoft.com/azure/active-directory/develop/v2-oauth2-auth-code-flow#request-an-authorization-code "Microsoft identity platform and OAuth 2.0 authorization code flow"
