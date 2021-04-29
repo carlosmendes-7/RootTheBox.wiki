@@ -335,9 +335,9 @@ Botnet database path.  Default: "files/botnet.db"
 Reward amount for each bot per interval. This can also be configured in the administrative interface when Botnets are Enabled.
 
 ### bot_reward_interval
-> Integer [minutes]
+> Integer [milliseconds]
 
-Award botnets every so many minutes.
+Award botnets every so many milliseconds.
 
 ### use_black_market
 > Boolean
@@ -435,9 +435,9 @@ This selection determines the method by which the scoreboard is primarily ranked
 This is the the limit of characters allowed for a pastebin post.  This can also be configured in the administrative interface when Team Sharing is Enabled.
 
 ### history_snapshot_interval
-> Integer [minutes]
+> Integer [milliseconds]
 
-Take game snapshots for history graphs every so many minutes, this data is used to generate the history graphs on the scoreboard.
+Take game snapshots for history graphs every so many milliseconds, this data is used to generate the history graphs on the scoreboard.
 
 # [Autosetup]
 
