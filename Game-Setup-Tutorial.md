@@ -22,7 +22,7 @@ A flag is a question the teams must answer or some information that must be retr
 See [creating flags](https://github.com/moloch--/RootTheBox/wiki/How-to-Create-a-Flag) for details on creating new flags.
 
 ## Game Levels
-All teams/players start at level 0 and unlock new levels by capturing a percentage of the flags on the current level, or paying money to unlock higher levels. Players cannot see or submit flags for levels they have not unlocked.
+By default, all teams/players start at level 0. Additional levels can be unlocked by capturing a percentage of the flags on the current level, paying money to unlock higher levels, gaining a certain number of points, or managed where the admin controls access. Players cannot see or submit flags for levels they have not unlocked.
 
 See [creating game levels](https://github.com/moloch--/RootTheBox/wiki/How-to-Create-a-Game-Level) for details on creating new game levels.
 
