@@ -126,6 +126,7 @@ apiVersion: v1
 kind: PersistentVolumeClaim
 metadata:
   name: sqllite-pv-claim
+  namespace: rootthebox
   labels:
     app: rootthebox
 spec:
