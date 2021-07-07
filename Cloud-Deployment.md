@@ -106,6 +106,7 @@ apiVersion: v1
 kind: Service
 metadata:
   name: memcached
+  namespace: rootthebox
 spec:
   type: ClusterIP
   selector:
