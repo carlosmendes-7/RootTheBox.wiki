@@ -20,7 +20,7 @@ The number of seconds each session can be alive without activity. Default: 3600
 ### origin
 > String 
 
-Set __origin__ to your IP/hostname with a `ws://` prefix, for example if your server's address is 192.168.1.1 and you're running the application on port 80, this setting should be `ws://192.168.1.1`.  If you're hosting it externally or through a reverse proxy, you'll want to set it to that address - Example: `ws://rootthebox.com`. This value is that websocket connections will be validated against so it's important to get it right!
+Set __origin__ to your IP/hostname with a `ws://` or `wss://` websocket prefix, for example if your server's address is 192.168.1.1 and you're running the application using http on port 8888, this setting should be `ws://192.168.1.1:8888`.  If you're hosting it externally or through a reverse proxy, you'll want to set it to that address - Example: `ws://rootthebox.com`. This value is what websocket connections will be validated against so it's important to get it right!
 
 ### theme
 > String
