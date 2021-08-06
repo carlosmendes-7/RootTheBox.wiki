@@ -12,6 +12,10 @@
 * [The Many Maxims of Maximally Effective CTFs](http://captf.com/maxims.html)
 * [PPP - Suggestions for running a CTF](https://github.com/pwning/docs/blob/master/suggestions-for-running-a-ctf.markdown)
 
+### Challenge Resources
+* [OWASP Juice Shop](https://owasp.org/www-project-juice-shop/)
+* [VulnHub](https://www.vulnhub.com/)
+
 ### Additional Info
 * [Secure Contact Information](https://keybase.io/moloch)
 * [Contributing Code](https://github.com/moloch--/RootTheBox/blob/master/CONTRIBUTING.md)
