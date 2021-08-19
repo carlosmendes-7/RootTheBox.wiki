@@ -13,9 +13,9 @@ The Web server is bound to this listen port, default is 8888 but you'll most lik
 Attach to which interface. 0.0.0.0 implies all available.
 
 ### session_age
-> Integer [seconds]
+> Integer [minutes]
 
-The number of seconds each session can be alive without activity. Default: 3600
+The number of minutes each session can be alive without activity. Default: 2880 (48 hours)
 
 ### origin
 > String 
