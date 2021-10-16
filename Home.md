@@ -13,6 +13,7 @@
 * [PPP - Suggestions for running a CTF](https://github.com/pwning/docs/blob/master/suggestions-for-running-a-ctf.markdown)
 
 ### Challenge Resources
+* [kCTF](https://google.github.io/kctf/introduction.html) Range Hosting
 * [OWASP Juice Shop](https://owasp.org/www-project-juice-shop/)
 * [VulnHub](https://www.vulnhub.com/)
 
