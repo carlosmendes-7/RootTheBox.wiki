@@ -4,7 +4,7 @@ RootTheBox comes included with an easy to use docker-compose configuration inten
 This assumes you have Git, [Docker](https://docs.docker.com/) and [docker-compose](https://docs.docker.com/compose/) installed.
 
 #### Clone RootTheBox
-1. Clone the Github repo, ```git clone git://github.com/moloch--/RootTheBox.git```
+1. Clone the Github repo, ```git clone https://github.com/moloch--/RootTheBox.git```
 2. Switch into the repo directory, ```cd RootTheBox```
 
 ### Update the container (if needed)
